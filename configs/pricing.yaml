@@ -1,0 +1,5 @@
+version: 1
+source: synthetic USD per million tokens
+cheap: [0.2, 0.6]
+strong: [3, 9]
+real: {}

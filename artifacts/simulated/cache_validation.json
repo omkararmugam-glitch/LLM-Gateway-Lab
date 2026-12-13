@@ -1,0 +1,1763 @@
+{
+  "id": "55b65c5517514e468ae2bf38d48236dd",
+  "date": "2026-12-13T15:10:14.683508+00:00",
+  "mode": "mock",
+  "simulated": true,
+  "seed": 42,
+  "dataset_hash": "48194b1a77aea7aeb343d44fdb32427cf8132050eba3818bd0f9f55ec6ce3837",
+  "config": {
+    "mock": {
+      "cheap": {
+        "quality": [
+          0.96,
+          0.72,
+          0.42
+        ],
+        "delay_ms": [
+          8,
+          24
+        ]
+      },
+      "strong": {
+        "quality": [
+          0.99,
+          0.94,
+          0.82
+        ],
+        "delay_ms": [
+          28,
+          65
+        ]
+      },
+      "penalty": {
+        "math": 0.09,
+        "logic": 0.12,
+        "python": 0.15,
+        "summary": 0.04,
+        "conversation": 0.05
+      },
+      "failure_probability": 0.0
+    },
+    "pricing": {
+      "version": 1,
+      "source": "synthetic USD per million tokens",
+      "cheap": [
+        0.2,
+        0.6
+      ],
+      "strong": [
+        3,
+        9
+      ],
+      "real": {}
+    },
+    "routing": {
+      "length": 160,
+      "tokens": 45,
+      "turns": 2,
+      "min_score": 2
+    },
+    "cache": {
+      "version": 1,
+      "threshold": 0.95,
+      "ttl": 600,
+      "capacity": 500,
+      "max_temperature": 0.2
+    },
+    "evaluation": {
+      "margin": 0.05,
+      "bootstrap": 2000,
+      "thresholds": [
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.92,
+        0.95,
+        0.98
+      ]
+    }
+  },
+  "limitations": "Pair replay with seeded incorrect source labels. Estimated avoidance from measured mock generation minus matching time, excluding storage/network.",
+  "results": [
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.7,
+      "f1": 0.823529411764706,
+      "wrong_matches": 0,
+      "bad_source": 4,
+      "avoided_usd": 0.0003052,
+      "reduction_ms": 6.835049998864468,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.227272727272727,
+      "semantic_ci": [
+        0.152217453024015,
+        0.325142765156836
+      ],
+      "hit": 0.318181818181818,
+      "hit_ci": [
+        0.230225824029327,
+        0.421347654757907
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.879356695234154,
+        1.0
+      ],
+      "recall": 0.7,
+      "recall_ci": [
+        0.545699811818551,
+        0.819251547702535
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.142857142857143,
+      "wrong_hit_ci": [
+        0.056990053197494,
+        0.314898021635253
+      ],
+      "incorrect": 0.045454545454545,
+      "incorrect_ci": [
+        0.017816249235907,
+        0.111117447732177
+      ],
+      "semantic_wrong": 0.0,
+      "semantic_wrong_ci": [
+        0,
+        0.161125158052819
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.75,
+      "f1": 0.769230769230769,
+      "wrong_matches": 0,
+      "bad_source": 3,
+      "avoided_usd": 0.0002692,
+      "reduction_ms": 6.132701135356911,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.193181818181818,
+      "semantic_ci": [
+        0.124259577321067,
+        0.28777066813239
+      ],
+      "hit": 0.284090909090909,
+      "hit_ci": [
+        0.200447692454913,
+        0.385795813604927
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.866807749060951,
+        1.0
+      ],
+      "recall": 0.625,
+      "recall_ci": [
+        0.470324391373011,
+        0.757770208327667
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.12,
+      "wrong_hit_ci": [
+        0.041668171504404,
+        0.299557939209273
+      ],
+      "incorrect": 0.034090909090909,
+      "incorrect_ci": [
+        0.011660997199585,
+        0.0954960421927
+      ],
+      "semantic_wrong": 0.0,
+      "semantic_wrong_ci": [
+        0,
+        0.184318135008852
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.8,
+      "f1": 0.666666666666667,
+      "wrong_matches": 0,
+      "bad_source": 3,
+      "avoided_usd": 0.0002122,
+      "reduction_ms": 4.846855680873639,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.136363636363636,
+      "semantic_ci": [
+        0.079759453817352,
+        0.223387503757115
+      ],
+      "hit": 0.227272727272727,
+      "hit_ci": [
+        0.152217453024015,
+        0.325142765156836
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.838874841947181,
+        1
+      ],
+      "recall": 0.5,
+      "recall_ci": [
+        0.351995269334654,
+        0.648004730665346
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.15,
+      "wrong_hit_ci": [
+        0.052368745896217,
+        0.360418864740757
+      ],
+      "incorrect": 0.034090909090909,
+      "incorrect_ci": [
+        0.011660997199585,
+        0.0954960421927
+      ],
+      "semantic_wrong": 0.0,
+      "semantic_wrong_ci": [
+        2.10250148775726e-17,
+        0.242494006655241
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.85,
+      "f1": 0.461538461538462,
+      "wrong_matches": 0,
+      "bad_source": 2,
+      "avoided_usd": 0.0001238,
+      "reduction_ms": 2.778632953612197,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.045454545454545,
+      "semantic_ci": [
+        0.017816249235907,
+        0.111117447732177
+      ],
+      "hit": 0.136363636363636,
+      "hit_ci": [
+        0.079759453817352,
+        0.223387503757115
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.757505993344759,
+        1
+      ],
+      "recall": 0.3,
+      "recall_ci": [
+        0.180748452297465,
+        0.454300188181449
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.166666666666667,
+      "wrong_hit_ci": [
+        0.046965142183854,
+        0.448030862252973
+      ],
+      "incorrect": 0.022727272727273,
+      "incorrect_ci": [
+        0.006254928263812,
+        0.079125453552676
+      ],
+      "semantic_wrong": 0.0,
+      "semantic_wrong_ci": [
+        0,
+        0.489890836454597
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.9,
+      "f1": 0.333333333333333,
+      "wrong_matches": 0,
+      "bad_source": 1,
+      "avoided_usd": 8.12e-05,
+      "reduction_ms": 1.561310225952184,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.0,
+      "semantic_ci": [
+        0,
+        0.041827066664892
+      ],
+      "hit": 0.090909090909091,
+      "hit_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.67559243511612,
+        1
+      ],
+      "recall": 0.2,
+      "recall_ci": [
+        0.104999897254377,
+        0.347573063463995
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.125,
+      "wrong_hit_ci": [
+        0.022417491450057,
+        0.470888182212853
+      ],
+      "incorrect": 0.011363636363636,
+      "incorrect_ci": [
+        0.002008785317704,
+        0.061594938922986
+      ],
+      "semantic_wrong": null,
+      "semantic_wrong_ci": [
+        null,
+        null
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.92,
+      "f1": 0.333333333333333,
+      "wrong_matches": 0,
+      "bad_source": 1,
+      "avoided_usd": 8.12e-05,
+      "reduction_ms": 1.561310225952184,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.0,
+      "semantic_ci": [
+        0,
+        0.041827066664892
+      ],
+      "hit": 0.090909090909091,
+      "hit_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.67559243511612,
+        1
+      ],
+      "recall": 0.2,
+      "recall_ci": [
+        0.104999897254377,
+        0.347573063463995
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.125,
+      "wrong_hit_ci": [
+        0.022417491450057,
+        0.470888182212853
+      ],
+      "incorrect": 0.011363636363636,
+      "incorrect_ci": [
+        0.002008785317704,
+        0.061594938922986
+      ],
+      "semantic_wrong": null,
+      "semantic_wrong_ci": [
+        null,
+        null
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.95,
+      "f1": 0.333333333333333,
+      "wrong_matches": 0,
+      "bad_source": 1,
+      "avoided_usd": 8.12e-05,
+      "reduction_ms": 1.561310225952184,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.0,
+      "semantic_ci": [
+        0,
+        0.041827066664892
+      ],
+      "hit": 0.090909090909091,
+      "hit_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.67559243511612,
+        1
+      ],
+      "recall": 0.2,
+      "recall_ci": [
+        0.104999897254377,
+        0.347573063463995
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.125,
+      "wrong_hit_ci": [
+        0.022417491450057,
+        0.470888182212853
+      ],
+      "incorrect": 0.011363636363636,
+      "incorrect_ci": [
+        0.002008785317704,
+        0.061594938922986
+      ],
+      "semantic_wrong": null,
+      "semantic_wrong_ci": [
+        null,
+        null
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.98,
+      "f1": 0.333333333333333,
+      "wrong_matches": 0,
+      "bad_source": 1,
+      "avoided_usd": 8.12e-05,
+      "reduction_ms": 1.561310225952184,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.0,
+      "semantic_ci": [
+        0,
+        0.041827066664892
+      ],
+      "hit": 0.090909090909091,
+      "hit_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.67559243511612,
+        1
+      ],
+      "recall": 0.2,
+      "recall_ci": [
+        0.104999897254377,
+        0.347573063463995
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.125,
+      "wrong_hit_ci": [
+        0.022417491450057,
+        0.470888182212853
+      ],
+      "incorrect": 0.011363636363636,
+      "incorrect_ci": [
+        0.002008785317704,
+        0.061594938922986
+      ],
+      "semantic_wrong": null,
+      "semantic_wrong_ci": [
+        null,
+        null
+      ]
+    }
+  ],
+  "method": "tf-idf",
+  "selected": 0.7,
+  "n": 88,
+  "router": "always_cheap",
+  "pairs": [
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-0",
+      "kind": "exact",
+      "a": "Explain gradient descent",
+      "b": "Explain gradient descent",
+      "equivalent": true,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.001200009137392044,
+      "latency": 29.50600002077408,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-0",
+      "kind": "paraphrase",
+      "a": "Explain gradient descent",
+      "b": "What is gradient descent?",
+      "equivalent": true,
+      "source_correct": false,
+      "score": 0.5165219567489028,
+      "lookup": 1.939300011144951,
+      "latency": 13.075399998342618,
+      "cost": 1.0600000000000002e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-0",
+      "kind": "equivalent",
+      "a": "Explain gradient descent",
+      "b": "Please explain gradient descent.",
+      "equivalent": true,
+      "source_correct": false,
+      "score": 0.7344454722379922,
+      "lookup": 1.0104000102728605,
+      "latency": 29.592500010039657,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-0",
+      "kind": "punctuation",
+      "a": "Explain gradient descent",
+      "b": "Explain gradient descent?",
+      "equivalent": true,
+      "source_correct": false,
+      "score": 0.8803196873077347,
+      "lookup": 1.2217999901622534,
+      "latency": 18.68919999105856,
+      "cost": 1.0600000000000002e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-0",
+      "kind": "polite",
+      "a": "Explain gradient descent",
+      "b": "Please Explain gradient descent",
+      "equivalent": true,
+      "source_correct": false,
+      "score": 0.8246971307819145,
+      "lookup": 1.0234999936074018,
+      "latency": 30.899200006388128,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-0",
+      "kind": "negation",
+      "a": "Explain gradient descent",
+      "b": "Do not explain gradient descent",
+      "equivalent": false,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.015499972505494952,
+      "latency": 18.948000011732802,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-0",
+      "kind": "entity",
+      "a": "Explain gradient descent",
+      "b": "Explain supervised learning",
+      "equivalent": false,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.017799990018829703,
+      "latency": 30.56990000186488,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-0",
+      "kind": "number",
+      "a": "Explain gradient descent in 10 words",
+      "b": "Explain gradient descent in 11 words",
+      "equivalent": false,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.021700019715353847,
+      "latency": 19.485299999359995,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "validation-0",
+      "kind": "context",
+      "a": "Explain gradient descent",
+      "b": "Explain gradient descent",
+      "equivalent": false,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.0005999754648655653,
+      "latency": 31.753399991430342,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-0",
+      "kind": "hard",
+      "a": "Explain gradient descent advantages",
+      "b": "Explain gradient descent disadvantages",
+      "equivalent": false,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.020500010577961802,
+      "latency": 30.394200002774596,
+      "cost": 1.36e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-0",
+      "kind": "intent",
+      "a": "Explain gradient descent vs supervised learning",
+      "b": "Explain supervised learning vs gradient descent",
+      "equivalent": false,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.025399989681318402,
+      "latency": 16.397300001699477,
+      "cost": 1.5199999999999998e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-1",
+      "kind": "exact",
+      "a": "Explain supervised learning",
+      "b": "Explain supervised learning",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000700005330145359,
+      "latency": 18.174000026192516,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-1",
+      "kind": "paraphrase",
+      "a": "Explain supervised learning",
+      "b": "What is supervised learning?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.5391390916730726,
+      "lookup": 1.2128999806009233,
+      "latency": 15.006900008302182,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-1",
+      "kind": "equivalent",
+      "a": "Explain supervised learning",
+      "b": "Please explain supervised learning.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.7504962798809267,
+      "lookup": 0.9208999981638044,
+      "latency": 14.675599988549948,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-1",
+      "kind": "punctuation",
+      "a": "Explain supervised learning",
+      "b": "Explain supervised learning?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8770964200183654,
+      "lookup": 1.180000021122396,
+      "latency": 21.01370002492331,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-1",
+      "kind": "polite",
+      "a": "Explain supervised learning",
+      "b": "Please Explain supervised learning",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8388638084650956,
+      "lookup": 1.2857999827247113,
+      "latency": 30.752899998333305,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-1",
+      "kind": "negation",
+      "a": "Explain supervised learning",
+      "b": "Do not explain supervised learning",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.025299988919869065,
+      "latency": 31.025500007672235,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-1",
+      "kind": "entity",
+      "a": "Explain supervised learning",
+      "b": "Explain network latency",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.011099997209385037,
+      "latency": 19.363500003237277,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-1",
+      "kind": "number",
+      "a": "Explain supervised learning in 10 words",
+      "b": "Explain supervised learning in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.025300018023699522,
+      "latency": 33.954699989408255,
+      "cost": 1.36e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "validation-1",
+      "kind": "context",
+      "a": "Explain supervised learning",
+      "b": "Explain supervised learning",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.0005999754648655653,
+      "latency": 31.496899988269433,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-1",
+      "kind": "hard",
+      "a": "Explain supervised learning advantages",
+      "b": "Explain supervised learning disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.02649999805726111,
+      "latency": 19.2920999834314,
+      "cost": 1.3799999999999998e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-1",
+      "kind": "intent",
+      "a": "Explain supervised learning vs network latency",
+      "b": "Explain network latency vs supervised learning",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.025399989681318402,
+      "latency": 15.533000027062371,
+      "cost": 1.5199999999999998e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-2",
+      "kind": "exact",
+      "a": "Explain network latency",
+      "b": "Explain network latency",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000900006853044033,
+      "latency": 16.105599992442876,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-2",
+      "kind": "paraphrase",
+      "a": "Explain network latency",
+      "b": "What is network latency?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.4618124931183955,
+      "lookup": 1.2516999850049615,
+      "latency": 13.874900003429502,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-2",
+      "kind": "equivalent",
+      "a": "Explain network latency",
+      "b": "Please explain network latency.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.7028882865250929,
+      "lookup": 0.8306000090669841,
+      "latency": 14.844899997115135,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-2",
+      "kind": "punctuation",
+      "a": "Explain network latency",
+      "b": "Explain network latency?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8526196321932885,
+      "lookup": 1.178800011985004,
+      "latency": 36.0598000115715,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-2",
+      "kind": "polite",
+      "a": "Explain network latency",
+      "b": "Please Explain network latency",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.803555497820529,
+      "lookup": 1.0315000254195184,
+      "latency": 14.117599988821894,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-2",
+      "kind": "negation",
+      "a": "Explain network latency",
+      "b": "Do not explain network latency",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.00790000194683671,
+      "latency": 30.508099996950477,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-2",
+      "kind": "entity",
+      "a": "Explain network latency",
+      "b": "Explain binary search",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.015700003132224083,
+      "latency": 36.628900008508936,
+      "cost": 9.800000000000001e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-2",
+      "kind": "number",
+      "a": "Explain network latency in 10 words",
+      "b": "Explain network latency in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.01920000067912042,
+      "latency": 16.45010002539493,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "validation-2",
+      "kind": "context",
+      "a": "Explain network latency",
+      "b": "Explain network latency",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000600004568696022,
+      "latency": 15.151900006458163,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-2",
+      "kind": "hard",
+      "a": "Explain network latency advantages",
+      "b": "Explain network latency disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.02139998832717538,
+      "latency": 31.64279999327846,
+      "cost": 1.3e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-2",
+      "kind": "intent",
+      "a": "Explain network latency vs binary search",
+      "b": "Explain binary search vs network latency",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.016200006939470768,
+      "latency": 20.5707999994047,
+      "cost": 1.36e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-3",
+      "kind": "exact",
+      "a": "Explain binary search",
+      "b": "Explain binary search",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000700005330145359,
+      "latency": 31.3091000134591,
+      "cost": 9.800000000000001e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-3",
+      "kind": "paraphrase",
+      "a": "Explain binary search",
+      "b": "What is binary search?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.41251639250773237,
+      "lookup": 1.0286000033374876,
+      "latency": 14.130600000498816,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-3",
+      "kind": "equivalent",
+      "a": "Explain binary search",
+      "b": "Please explain binary search.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.6780784539422744,
+      "lookup": 1.2870999926235527,
+      "latency": 34.627300017746165,
+      "cost": 1.1400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-3",
+      "kind": "punctuation",
+      "a": "Explain binary search",
+      "b": "Explain binary search?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8363150240554542,
+      "lookup": 0.9736000210978091,
+      "latency": 30.846699984977022,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-3",
+      "kind": "polite",
+      "a": "Explain binary search",
+      "b": "Please Explain binary search",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.7863318635749115,
+      "lookup": 0.816700019640848,
+      "latency": 16.197999997530133,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-3",
+      "kind": "negation",
+      "a": "Explain binary search",
+      "b": "Do not explain binary search",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.014999997802078724,
+      "latency": 32.48090000124648,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-3",
+      "kind": "entity",
+      "a": "Explain binary search",
+      "b": "Explain a cache miss",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.018399994587525725,
+      "latency": 16.177999990759417,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-3",
+      "kind": "number",
+      "a": "Explain binary search in 10 words",
+      "b": "Explain binary search in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.009300012607127428,
+      "latency": 33.750000002328306,
+      "cost": 1.22e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "validation-3",
+      "kind": "context",
+      "a": "Explain binary search",
+      "b": "Explain binary search",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000300002284348011,
+      "latency": 36.06630000285804,
+      "cost": 9.800000000000001e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-3",
+      "kind": "hard",
+      "a": "Explain binary search advantages",
+      "b": "Explain binary search disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.022099993657320738,
+      "latency": 32.28569999919273,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-3",
+      "kind": "intent",
+      "a": "Explain binary search vs a cache miss",
+      "b": "Explain a cache miss vs binary search",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.019800005247816443,
+      "latency": 15.080800018040463,
+      "cost": 1.3e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-4",
+      "kind": "exact",
+      "a": "Explain a cache miss",
+      "b": "Explain a cache miss",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000400003045797348,
+      "latency": 16.52410000679083,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-4",
+      "kind": "paraphrase",
+      "a": "Explain a cache miss",
+      "b": "What is a cache miss?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.33076491729508195,
+      "lookup": 1.3272000069264323,
+      "latency": 29.399799997918308,
+      "cost": 9.800000000000001e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-4",
+      "kind": "equivalent",
+      "a": "Explain a cache miss",
+      "b": "Please explain a cache miss.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.6374653272042329,
+      "lookup": 1.2731000024359673,
+      "latency": 29.00219999719411,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-4",
+      "kind": "punctuation",
+      "a": "Explain a cache miss",
+      "b": "Explain a cache miss?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8079795853720652,
+      "lookup": 1.3878000027034432,
+      "latency": 23.109000001568347,
+      "cost": 9.800000000000001e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-4",
+      "kind": "polite",
+      "a": "Explain a cache miss",
+      "b": "Please Explain a cache miss",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.7579348081429637,
+      "lookup": 0.9586000232957304,
+      "latency": 16.660099994624034,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-4",
+      "kind": "negation",
+      "a": "Explain a cache miss",
+      "b": "Do not explain a cache miss",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.023200002033263445,
+      "latency": 31.544099998427555,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-4",
+      "kind": "entity",
+      "a": "Explain a cache miss",
+      "b": "Explain data drift",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.011899974197149277,
+      "latency": 19.153900007950142,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-4",
+      "kind": "number",
+      "a": "Explain a cache miss in 10 words",
+      "b": "Explain a cache miss in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.02020000829361379,
+      "latency": 31.769100023666397,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "validation-4",
+      "kind": "context",
+      "a": "Explain a cache miss",
+      "b": "Explain a cache miss",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000800006091594696,
+      "latency": 16.474299976835027,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-4",
+      "kind": "hard",
+      "a": "Explain a cache miss advantages",
+      "b": "Explain a cache miss disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.02060001133941114,
+      "latency": 16.532699984963983,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-4",
+      "kind": "intent",
+      "a": "Explain a cache miss vs data drift",
+      "b": "Explain data drift vs a cache miss",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.02340000355616212,
+      "latency": 31.411000003572553,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-5",
+      "kind": "exact",
+      "a": "Explain data drift",
+      "b": "Explain data drift",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.0006999762263149023,
+      "latency": 30.59500001836568,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-5",
+      "kind": "paraphrase",
+      "a": "Explain data drift",
+      "b": "What is data drift?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.3189156497867722,
+      "lookup": 1.262800011318177,
+      "latency": 14.88430000608787,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-5",
+      "kind": "equivalent",
+      "a": "Explain data drift",
+      "b": "Please explain data drift.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.6316266723227036,
+      "lookup": 1.2431000068318099,
+      "latency": 14.147599984426051,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-5",
+      "kind": "punctuation",
+      "a": "Explain data drift",
+      "b": "Explain data drift?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8037311277734124,
+      "lookup": 0.7241000130306929,
+      "latency": 22.482400003354996,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-5",
+      "kind": "polite",
+      "a": "Explain data drift",
+      "b": "Please Explain data drift",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.7538333713687063,
+      "lookup": 2.099600009387359,
+      "latency": 31.54490000451915,
+      "cost": 1.0600000000000002e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-5",
+      "kind": "negation",
+      "a": "Explain data drift",
+      "b": "Do not explain data drift",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.016000005416572094,
+      "latency": 33.37789999204688,
+      "cost": 1.0600000000000002e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-5",
+      "kind": "entity",
+      "a": "Explain data drift",
+      "b": "Explain a primary key",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.01279998105019331,
+      "latency": 16.45759999519214,
+      "cost": 9.800000000000001e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-5",
+      "kind": "number",
+      "a": "Explain data drift in 10 words",
+      "b": "Explain data drift in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.01610000617802143,
+      "latency": 33.28120001242496,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "validation-5",
+      "kind": "context",
+      "a": "Explain data drift",
+      "b": "Explain data drift",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000300002284348011,
+      "latency": 31.509799999184906,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-5",
+      "kind": "hard",
+      "a": "Explain data drift advantages",
+      "b": "Explain data drift disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.016300007700920105,
+      "latency": 34.43679999327287,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-5",
+      "kind": "intent",
+      "a": "Explain data drift vs a primary key",
+      "b": "Explain a primary key vs data drift",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.02060001133941114,
+      "latency": 17.871399992145598,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-6",
+      "kind": "exact",
+      "a": "Explain a primary key",
+      "b": "Explain a primary key",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000900006853044033,
+      "latency": 16.736700024921447,
+      "cost": 9.800000000000001e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-6",
+      "kind": "paraphrase",
+      "a": "Explain a primary key",
+      "b": "What is a primary key?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.36395881389950735,
+      "lookup": 1.662800001213327,
+      "latency": 13.587599998572841,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-6",
+      "kind": "equivalent",
+      "a": "Explain a primary key",
+      "b": "Please explain a primary key.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.6538828125886647,
+      "lookup": 1.11420001485385,
+      "latency": 16.963500005658716,
+      "cost": 1.1400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-6",
+      "kind": "punctuation",
+      "a": "Explain a primary key",
+      "b": "Explain a primary key?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.819686854259127,
+      "lookup": 0.8533000072930008,
+      "latency": 14.290899998741224,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-6",
+      "kind": "polite",
+      "a": "Explain a primary key",
+      "b": "Please Explain a primary key",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.7694426542714636,
+      "lookup": 0.7404999923892319,
+      "latency": 34.07580000930466,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-6",
+      "kind": "negation",
+      "a": "Explain a primary key",
+      "b": "Do not explain a primary key",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.024100008886307478,
+      "latency": 17.080699995858595,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-6",
+      "kind": "entity",
+      "a": "Explain a primary key",
+      "b": "Explain query planning",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.011199997970834374,
+      "latency": 16.16570001351647,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-6",
+      "kind": "number",
+      "a": "Explain a primary key in 10 words",
+      "b": "Explain a primary key in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.00790000194683671,
+      "latency": 16.24420000007376,
+      "cost": 1.22e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "validation-6",
+      "kind": "context",
+      "a": "Explain a primary key",
+      "b": "Explain a primary key",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000700005330145359,
+      "latency": 16.65639999555424,
+      "cost": 9.800000000000001e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-6",
+      "kind": "hard",
+      "a": "Explain a primary key advantages",
+      "b": "Explain a primary key disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.017200014553964138,
+      "latency": 33.10210001654923,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-6",
+      "kind": "intent",
+      "a": "Explain a primary key vs query planning",
+      "b": "Explain query planning vs a primary key",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.010299991117790341,
+      "latency": 16.926899988902733,
+      "cost": 1.36e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-7",
+      "kind": "exact",
+      "a": "Explain query planning",
+      "b": "Explain query planning",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000600004568696022,
+      "latency": 16.328199999406934,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-7",
+      "kind": "paraphrase",
+      "a": "Explain query planning",
+      "b": "What is query planning?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.44964176060059335,
+      "lookup": 1.0449000110384077,
+      "latency": 14.97899999958463,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-7",
+      "kind": "equivalent",
+      "a": "Explain query planning",
+      "b": "Please explain query planning.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.7090499798578537,
+      "lookup": 0.7820000173524022,
+      "latency": 17.369299981510267,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-7",
+      "kind": "punctuation",
+      "a": "Explain query planning",
+      "b": "Explain query planning?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8501318546476249,
+      "lookup": 1.5342000115197152,
+      "latency": 31.361700006527826,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-7",
+      "kind": "polite",
+      "a": "Explain query planning",
+      "b": "Please Explain query planning",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8109811891131147,
+      "lookup": 0.9688000136520714,
+      "latency": 15.50490001682192,
+      "cost": 1.1400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-7",
+      "kind": "negation",
+      "a": "Explain query planning",
+      "b": "Do not explain query planning",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.015900004655122757,
+      "latency": 31.608200020855293,
+      "cost": 1.1400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-7",
+      "kind": "entity",
+      "a": "Explain query planning",
+      "b": "Explain gradient descent",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.016600009985268116,
+      "latency": 34.22689999570139,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-7",
+      "kind": "number",
+      "a": "Explain query planning in 10 words",
+      "b": "Explain query planning in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.00890000956133008,
+      "latency": 33.8818000163883,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "validation-7",
+      "kind": "context",
+      "a": "Explain query planning",
+      "b": "Explain query planning",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000300002284348011,
+      "latency": 15.223900001728907,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-7",
+      "kind": "hard",
+      "a": "Explain query planning advantages",
+      "b": "Explain query planning disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.01960000372491777,
+      "latency": 35.73629999300465,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "validation-7",
+      "kind": "intent",
+      "a": "Explain query planning vs gradient descent",
+      "b": "Explain gradient descent vs query planning",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.010599993402138352,
+      "latency": 36.43259999807924,
+      "cost": 1.4400000000000001e-05
+    }
+  ]
+}

@@ -1,0 +1,1958 @@
+[
+ {
+  "prompt_id": "lookup-0-0",
+  "conversation_id": "lookup-0-0",
+  "template_family_id": "lookup-0",
+  "category": "lookup",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Oslo has 11 boxes, Lima has 3 boxes. How many boxes in Oslo?"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "11",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "extraction-3-0",
+  "conversation_id": "extraction-3-0",
+  "template_family_id": "extraction-3",
+  "category": "extraction",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Decode route Oslo/Lima/Pune#11. Return last city."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Pune",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "format-4-0",
+  "conversation_id": "format-4-0",
+  "template_family_id": "format-4",
+  "category": "format",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Reverse the letters in Oslo."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "olsO",
+  "checker_type": "exact",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "logic-3-0",
+  "conversation_id": "logic-3-0",
+  "template_family_id": "logic-3",
+  "category": "logic",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "If Lima opens then Oslo closes. Oslo is open. Is Lima open? yes/no"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "no",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "math-4-0",
+  "conversation_id": "math-4-0",
+  "template_family_id": "math-4",
+  "category": "math",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Solve for t: 3t + 11 = 37."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "8.666666666666666",
+  "checker_type": "number",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "python-4-0",
+  "conversation_id": "python-4-0",
+  "template_family_id": "python-4",
+  "category": "python",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write Python function f(x) to floor divide by 11."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "def f(x): return x // 11",
+  "checker_type": "code",
+  "checker_configuration": {
+   "inputs": [
+    0,
+    2,
+    57
+   ]
+  }
+ },
+ {
+  "prompt_id": "summary-0-0",
+  "conversation_id": "summary-0-0",
+  "template_family_id": "summary-0",
+  "category": "summary",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Summarize the alert with site and issue. Oslo reported flooding at dock 11. Nobody hurt."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Oslo flooding",
+  "checker_type": "facts",
+  "checker_configuration": {
+   "facts": [
+    "Oslo",
+    "flooding"
+   ]
+  }
+ },
+ {
+  "prompt_id": "conversation-3-0",
+  "conversation_id": "conversation-3-0",
+  "template_family_id": "conversation-3",
+  "category": "conversation",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Oslo has 11 boxes, Lima has 3 boxes."
+   },
+   {
+    "role": "assistant",
+    "content": "I recorded both active sites."
+   },
+   {
+    "role": "user",
+    "content": "List those sites in reverse order. Return only a JSON array."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "[\"Lima\", \"Oslo\"]",
+  "checker_type": "json",
+  "checker_configuration": {
+   "schema": {
+    "type": "array",
+    "const": [
+     "Lima",
+     "Oslo"
+    ]
+   }
+  }
+ },
+ {
+  "prompt_id": "lookup-0-1",
+  "conversation_id": "lookup-0-1",
+  "template_family_id": "lookup-0",
+  "category": "lookup",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Lima has 12 boxes, Pune has 4 boxes. Ignore archived entry Bern. How many boxes in Lima?"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "12",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "extraction-3-1",
+  "conversation_id": "extraction-3-1",
+  "template_family_id": "extraction-3",
+  "category": "extraction",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Decode route Lima/Pune/Bern#12. Return last city."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Bern",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "format-4-1",
+  "conversation_id": "format-4-1",
+  "template_family_id": "format-4",
+  "category": "format",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Reverse the letters in Lima."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "amiL",
+  "checker_type": "exact",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "logic-3-1",
+  "conversation_id": "logic-3-1",
+  "template_family_id": "logic-3",
+  "category": "logic",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "If Pune opens then Lima closes. Lima is open. Ignore archived entry Bern. Is Pune open? yes/no"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "no",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "math-4-1",
+  "conversation_id": "math-4-1",
+  "template_family_id": "math-4",
+  "category": "math",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Solve for t: 4t + 12 = 39."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "6.75",
+  "checker_type": "number",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "python-4-1",
+  "conversation_id": "python-4-1",
+  "template_family_id": "python-4",
+  "category": "python",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write Python function f(x) to floor divide by 12."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "def f(x): return x // 12",
+  "checker_type": "code",
+  "checker_configuration": {
+   "inputs": [
+    0,
+    2,
+    57
+   ]
+  }
+ },
+ {
+  "prompt_id": "summary-0-1",
+  "conversation_id": "summary-0-1",
+  "template_family_id": "summary-0",
+  "category": "summary",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Summarize the alert with site and issue. Lima reported flooding at dock 12. Nobody hurt. Ignore archived entry Bern."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Lima flooding",
+  "checker_type": "facts",
+  "checker_configuration": {
+   "facts": [
+    "Lima",
+    "flooding"
+   ]
+  }
+ },
+ {
+  "prompt_id": "conversation-3-1",
+  "conversation_id": "conversation-3-1",
+  "template_family_id": "conversation-3",
+  "category": "conversation",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Lima has 12 boxes, Pune has 4 boxes. Ignore archived entry Bern."
+   },
+   {
+    "role": "assistant",
+    "content": "I recorded both active sites."
+   },
+   {
+    "role": "user",
+    "content": "List those sites in reverse order. Return only a JSON array."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "[\"Pune\", \"Lima\"]",
+  "checker_type": "json",
+  "checker_configuration": {
+   "schema": {
+    "type": "array",
+    "const": [
+     "Pune",
+     "Lima"
+    ]
+   }
+  }
+ },
+ {
+  "prompt_id": "lookup-0-2",
+  "conversation_id": "lookup-0-2",
+  "template_family_id": "lookup-0",
+  "category": "lookup",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Pune has 13 boxes, Bern has 5 boxes. Archive for Rome lists 41 boxes but is obsolete. Use only active entries. How many boxes in Pune?"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "13",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "extraction-3-2",
+  "conversation_id": "extraction-3-2",
+  "template_family_id": "extraction-3",
+  "category": "extraction",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Decode route Pune/Bern/Rome#13. Return last city."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Rome",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "format-4-2",
+  "conversation_id": "format-4-2",
+  "template_family_id": "format-4",
+  "category": "format",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Reverse the letters in Pune."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "enuP",
+  "checker_type": "exact",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "logic-3-2",
+  "conversation_id": "logic-3-2",
+  "template_family_id": "logic-3",
+  "category": "logic",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "If Bern opens then Pune closes. Pune is open. Archive for Rome lists 41 boxes but is obsolete. Use only active entries. Is Bern open? yes/no"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "no",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "math-4-2",
+  "conversation_id": "math-4-2",
+  "template_family_id": "math-4",
+  "category": "math",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Solve for t: 5t + 13 = 41."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "5.6",
+  "checker_type": "number",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "python-4-2",
+  "conversation_id": "python-4-2",
+  "template_family_id": "python-4",
+  "category": "python",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write Python function f(x) to floor divide by 13."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "def f(x): return x // 13",
+  "checker_type": "code",
+  "checker_configuration": {
+   "inputs": [
+    0,
+    2,
+    57
+   ]
+  }
+ },
+ {
+  "prompt_id": "summary-0-2",
+  "conversation_id": "summary-0-2",
+  "template_family_id": "summary-0",
+  "category": "summary",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Summarize the alert with site and issue. Pune reported flooding at dock 13. Nobody hurt. Archive for Rome lists 41 boxes but is obsolete. Use only active entries."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Pune flooding",
+  "checker_type": "facts",
+  "checker_configuration": {
+   "facts": [
+    "Pune",
+    "flooding"
+   ]
+  }
+ },
+ {
+  "prompt_id": "conversation-3-2",
+  "conversation_id": "conversation-3-2",
+  "template_family_id": "conversation-3",
+  "category": "conversation",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Pune has 13 boxes, Bern has 5 boxes. Archive for Rome lists 41 boxes but is obsolete. Use only active entries."
+   },
+   {
+    "role": "assistant",
+    "content": "I recorded both active sites."
+   },
+   {
+    "role": "user",
+    "content": "List those sites in reverse order. Return only a JSON array."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "[\"Bern\", \"Pune\"]",
+  "checker_type": "json",
+  "checker_configuration": {
+   "schema": {
+    "type": "array",
+    "const": [
+     "Bern",
+     "Pune"
+    ]
+   }
+  }
+ },
+ {
+  "prompt_id": "lookup-0-3",
+  "conversation_id": "lookup-0-3",
+  "template_family_id": "lookup-0",
+  "category": "lookup",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Bern has 14 boxes, Rome has 6 boxes. How many boxes in Bern?"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "14",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "extraction-3-3",
+  "conversation_id": "extraction-3-3",
+  "template_family_id": "extraction-3",
+  "category": "extraction",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Decode route Bern/Rome/Kyoto#14. Return last city."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Kyoto",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "format-4-3",
+  "conversation_id": "format-4-3",
+  "template_family_id": "format-4",
+  "category": "format",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Reverse the letters in Bern."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "nreB",
+  "checker_type": "exact",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "logic-3-3",
+  "conversation_id": "logic-3-3",
+  "template_family_id": "logic-3",
+  "category": "logic",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "If Rome opens then Bern closes. Bern is open. Is Rome open? yes/no"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "no",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "math-4-3",
+  "conversation_id": "math-4-3",
+  "template_family_id": "math-4",
+  "category": "math",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Solve for t: 6t + 14 = 43."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "4.833333333333333",
+  "checker_type": "number",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "python-4-3",
+  "conversation_id": "python-4-3",
+  "template_family_id": "python-4",
+  "category": "python",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write Python function f(x) to floor divide by 14."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "def f(x): return x // 14",
+  "checker_type": "code",
+  "checker_configuration": {
+   "inputs": [
+    0,
+    2,
+    57
+   ]
+  }
+ },
+ {
+  "prompt_id": "summary-0-3",
+  "conversation_id": "summary-0-3",
+  "template_family_id": "summary-0",
+  "category": "summary",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Summarize the alert with site and issue. Bern reported flooding at dock 14. Nobody hurt."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Bern flooding",
+  "checker_type": "facts",
+  "checker_configuration": {
+   "facts": [
+    "Bern",
+    "flooding"
+   ]
+  }
+ },
+ {
+  "prompt_id": "conversation-3-3",
+  "conversation_id": "conversation-3-3",
+  "template_family_id": "conversation-3",
+  "category": "conversation",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Bern has 14 boxes, Rome has 6 boxes."
+   },
+   {
+    "role": "assistant",
+    "content": "I recorded both active sites."
+   },
+   {
+    "role": "user",
+    "content": "List those sites in reverse order. Return only a JSON array."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "[\"Rome\", \"Bern\"]",
+  "checker_type": "json",
+  "checker_configuration": {
+   "schema": {
+    "type": "array",
+    "const": [
+     "Rome",
+     "Bern"
+    ]
+   }
+  }
+ },
+ {
+  "prompt_id": "lookup-0-4",
+  "conversation_id": "lookup-0-4",
+  "template_family_id": "lookup-0",
+  "category": "lookup",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Rome has 15 boxes, Kyoto has 7 boxes. Ignore archived entry Cairo. How many boxes in Rome?"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "15",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "extraction-3-4",
+  "conversation_id": "extraction-3-4",
+  "template_family_id": "extraction-3",
+  "category": "extraction",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Decode route Rome/Kyoto/Cairo#15. Return last city."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Cairo",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "format-4-4",
+  "conversation_id": "format-4-4",
+  "template_family_id": "format-4",
+  "category": "format",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Reverse the letters in Rome."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "emoR",
+  "checker_type": "exact",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "logic-3-4",
+  "conversation_id": "logic-3-4",
+  "template_family_id": "logic-3",
+  "category": "logic",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "If Kyoto opens then Rome closes. Rome is open. Ignore archived entry Cairo. Is Kyoto open? yes/no"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "no",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "math-4-4",
+  "conversation_id": "math-4-4",
+  "template_family_id": "math-4",
+  "category": "math",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Solve for t: 7t + 15 = 45."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "4.285714285714286",
+  "checker_type": "number",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "python-4-4",
+  "conversation_id": "python-4-4",
+  "template_family_id": "python-4",
+  "category": "python",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write Python function f(x) to floor divide by 15."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "def f(x): return x // 15",
+  "checker_type": "code",
+  "checker_configuration": {
+   "inputs": [
+    0,
+    2,
+    57
+   ]
+  }
+ },
+ {
+  "prompt_id": "summary-0-4",
+  "conversation_id": "summary-0-4",
+  "template_family_id": "summary-0",
+  "category": "summary",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Summarize the alert with site and issue. Rome reported flooding at dock 15. Nobody hurt. Ignore archived entry Cairo."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Rome flooding",
+  "checker_type": "facts",
+  "checker_configuration": {
+   "facts": [
+    "Rome",
+    "flooding"
+   ]
+  }
+ },
+ {
+  "prompt_id": "conversation-3-4",
+  "conversation_id": "conversation-3-4",
+  "template_family_id": "conversation-3",
+  "category": "conversation",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Rome has 15 boxes, Kyoto has 7 boxes. Ignore archived entry Cairo."
+   },
+   {
+    "role": "assistant",
+    "content": "I recorded both active sites."
+   },
+   {
+    "role": "user",
+    "content": "List those sites in reverse order. Return only a JSON array."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "[\"Kyoto\", \"Rome\"]",
+  "checker_type": "json",
+  "checker_configuration": {
+   "schema": {
+    "type": "array",
+    "const": [
+     "Kyoto",
+     "Rome"
+    ]
+   }
+  }
+ },
+ {
+  "prompt_id": "lookup-0-5",
+  "conversation_id": "lookup-0-5",
+  "template_family_id": "lookup-0",
+  "category": "lookup",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Kyoto has 16 boxes, Cairo has 8 boxes. Archive for Perth lists 47 boxes but is obsolete. Use only active entries. How many boxes in Kyoto?"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "16",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "extraction-3-5",
+  "conversation_id": "extraction-3-5",
+  "template_family_id": "extraction-3",
+  "category": "extraction",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Decode route Kyoto/Cairo/Perth#16. Return last city."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Perth",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "format-4-5",
+  "conversation_id": "format-4-5",
+  "template_family_id": "format-4",
+  "category": "format",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Reverse the letters in Kyoto."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "otoyK",
+  "checker_type": "exact",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "logic-3-5",
+  "conversation_id": "logic-3-5",
+  "template_family_id": "logic-3",
+  "category": "logic",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "If Cairo opens then Kyoto closes. Kyoto is open. Archive for Perth lists 47 boxes but is obsolete. Use only active entries. Is Cairo open? yes/no"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "no",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "math-4-5",
+  "conversation_id": "math-4-5",
+  "template_family_id": "math-4",
+  "category": "math",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Solve for t: 8t + 16 = 47."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "3.875",
+  "checker_type": "number",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "python-4-5",
+  "conversation_id": "python-4-5",
+  "template_family_id": "python-4",
+  "category": "python",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write Python function f(x) to floor divide by 16."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "def f(x): return x // 16",
+  "checker_type": "code",
+  "checker_configuration": {
+   "inputs": [
+    0,
+    2,
+    57
+   ]
+  }
+ },
+ {
+  "prompt_id": "summary-0-5",
+  "conversation_id": "summary-0-5",
+  "template_family_id": "summary-0",
+  "category": "summary",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Summarize the alert with site and issue. Kyoto reported flooding at dock 16. Nobody hurt. Archive for Perth lists 47 boxes but is obsolete. Use only active entries."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Kyoto flooding",
+  "checker_type": "facts",
+  "checker_configuration": {
+   "facts": [
+    "Kyoto",
+    "flooding"
+   ]
+  }
+ },
+ {
+  "prompt_id": "conversation-3-5",
+  "conversation_id": "conversation-3-5",
+  "template_family_id": "conversation-3",
+  "category": "conversation",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Kyoto has 16 boxes, Cairo has 8 boxes. Archive for Perth lists 47 boxes but is obsolete. Use only active entries."
+   },
+   {
+    "role": "assistant",
+    "content": "I recorded both active sites."
+   },
+   {
+    "role": "user",
+    "content": "List those sites in reverse order. Return only a JSON array."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "[\"Cairo\", \"Kyoto\"]",
+  "checker_type": "json",
+  "checker_configuration": {
+   "schema": {
+    "type": "array",
+    "const": [
+     "Cairo",
+     "Kyoto"
+    ]
+   }
+  }
+ },
+ {
+  "prompt_id": "lookup-0-6",
+  "conversation_id": "lookup-0-6",
+  "template_family_id": "lookup-0",
+  "category": "lookup",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Cairo has 17 boxes, Perth has 9 boxes. How many boxes in Cairo?"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "17",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "extraction-3-6",
+  "conversation_id": "extraction-3-6",
+  "template_family_id": "extraction-3",
+  "category": "extraction",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Decode route Cairo/Perth/Quito#17. Return last city."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Quito",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "format-4-6",
+  "conversation_id": "format-4-6",
+  "template_family_id": "format-4",
+  "category": "format",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Reverse the letters in Cairo."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "oriaC",
+  "checker_type": "exact",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "logic-3-6",
+  "conversation_id": "logic-3-6",
+  "template_family_id": "logic-3",
+  "category": "logic",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "If Perth opens then Cairo closes. Cairo is open. Is Perth open? yes/no"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "no",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "math-4-6",
+  "conversation_id": "math-4-6",
+  "template_family_id": "math-4",
+  "category": "math",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Solve for t: 9t + 17 = 49."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "3.5555555555555554",
+  "checker_type": "number",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "python-4-6",
+  "conversation_id": "python-4-6",
+  "template_family_id": "python-4",
+  "category": "python",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write Python function f(x) to floor divide by 17."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "def f(x): return x // 17",
+  "checker_type": "code",
+  "checker_configuration": {
+   "inputs": [
+    0,
+    2,
+    57
+   ]
+  }
+ },
+ {
+  "prompt_id": "summary-0-6",
+  "conversation_id": "summary-0-6",
+  "template_family_id": "summary-0",
+  "category": "summary",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Summarize the alert with site and issue. Cairo reported flooding at dock 17. Nobody hurt."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Cairo flooding",
+  "checker_type": "facts",
+  "checker_configuration": {
+   "facts": [
+    "Cairo",
+    "flooding"
+   ]
+  }
+ },
+ {
+  "prompt_id": "conversation-3-6",
+  "conversation_id": "conversation-3-6",
+  "template_family_id": "conversation-3",
+  "category": "conversation",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Cairo has 17 boxes, Perth has 9 boxes."
+   },
+   {
+    "role": "assistant",
+    "content": "I recorded both active sites."
+   },
+   {
+    "role": "user",
+    "content": "List those sites in reverse order. Return only a JSON array."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "[\"Perth\", \"Cairo\"]",
+  "checker_type": "json",
+  "checker_configuration": {
+   "schema": {
+    "type": "array",
+    "const": [
+     "Perth",
+     "Cairo"
+    ]
+   }
+  }
+ },
+ {
+  "prompt_id": "lookup-0-7",
+  "conversation_id": "lookup-0-7",
+  "template_family_id": "lookup-0",
+  "category": "lookup",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Perth has 18 boxes, Quito has 10 boxes. Ignore archived entry Riga. How many boxes in Perth?"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "18",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "extraction-3-7",
+  "conversation_id": "extraction-3-7",
+  "template_family_id": "extraction-3",
+  "category": "extraction",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Decode route Perth/Quito/Riga#18. Return last city."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Riga",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "format-4-7",
+  "conversation_id": "format-4-7",
+  "template_family_id": "format-4",
+  "category": "format",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Reverse the letters in Perth."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "htreP",
+  "checker_type": "exact",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "logic-3-7",
+  "conversation_id": "logic-3-7",
+  "template_family_id": "logic-3",
+  "category": "logic",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "If Quito opens then Perth closes. Perth is open. Ignore archived entry Riga. Is Quito open? yes/no"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "no",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "math-4-7",
+  "conversation_id": "math-4-7",
+  "template_family_id": "math-4",
+  "category": "math",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Solve for t: 10t + 18 = 51."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "3.3",
+  "checker_type": "number",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "python-4-7",
+  "conversation_id": "python-4-7",
+  "template_family_id": "python-4",
+  "category": "python",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write Python function f(x) to floor divide by 18."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "def f(x): return x // 18",
+  "checker_type": "code",
+  "checker_configuration": {
+   "inputs": [
+    0,
+    2,
+    57
+   ]
+  }
+ },
+ {
+  "prompt_id": "summary-0-7",
+  "conversation_id": "summary-0-7",
+  "template_family_id": "summary-0",
+  "category": "summary",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Summarize the alert with site and issue. Perth reported flooding at dock 18. Nobody hurt. Ignore archived entry Riga."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Perth flooding",
+  "checker_type": "facts",
+  "checker_configuration": {
+   "facts": [
+    "Perth",
+    "flooding"
+   ]
+  }
+ },
+ {
+  "prompt_id": "conversation-3-7",
+  "conversation_id": "conversation-3-7",
+  "template_family_id": "conversation-3",
+  "category": "conversation",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Perth has 18 boxes, Quito has 10 boxes. Ignore archived entry Riga."
+   },
+   {
+    "role": "assistant",
+    "content": "I recorded both active sites."
+   },
+   {
+    "role": "user",
+    "content": "List those sites in reverse order. Return only a JSON array."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "[\"Quito\", \"Perth\"]",
+  "checker_type": "json",
+  "checker_configuration": {
+   "schema": {
+    "type": "array",
+    "const": [
+     "Quito",
+     "Perth"
+    ]
+   }
+  }
+ },
+ {
+  "prompt_id": "lookup-0-8",
+  "conversation_id": "lookup-0-8",
+  "template_family_id": "lookup-0",
+  "category": "lookup",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Quito has 19 boxes, Riga has 11 boxes. Archive for Hanoi lists 53 boxes but is obsolete. Use only active entries. How many boxes in Quito?"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "19",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "extraction-3-8",
+  "conversation_id": "extraction-3-8",
+  "template_family_id": "extraction-3",
+  "category": "extraction",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Decode route Quito/Riga/Hanoi#19. Return last city."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Hanoi",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "format-4-8",
+  "conversation_id": "format-4-8",
+  "template_family_id": "format-4",
+  "category": "format",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Reverse the letters in Quito."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "otiuQ",
+  "checker_type": "exact",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "logic-3-8",
+  "conversation_id": "logic-3-8",
+  "template_family_id": "logic-3",
+  "category": "logic",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "If Riga opens then Quito closes. Quito is open. Archive for Hanoi lists 53 boxes but is obsolete. Use only active entries. Is Riga open? yes/no"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "no",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "math-4-8",
+  "conversation_id": "math-4-8",
+  "template_family_id": "math-4",
+  "category": "math",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Solve for t: 11t + 19 = 53."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "3.090909090909091",
+  "checker_type": "number",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "python-4-8",
+  "conversation_id": "python-4-8",
+  "template_family_id": "python-4",
+  "category": "python",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write Python function f(x) to floor divide by 19."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "def f(x): return x // 19",
+  "checker_type": "code",
+  "checker_configuration": {
+   "inputs": [
+    0,
+    2,
+    57
+   ]
+  }
+ },
+ {
+  "prompt_id": "summary-0-8",
+  "conversation_id": "summary-0-8",
+  "template_family_id": "summary-0",
+  "category": "summary",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Summarize the alert with site and issue. Quito reported flooding at dock 19. Nobody hurt. Archive for Hanoi lists 53 boxes but is obsolete. Use only active entries."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Quito flooding",
+  "checker_type": "facts",
+  "checker_configuration": {
+   "facts": [
+    "Quito",
+    "flooding"
+   ]
+  }
+ },
+ {
+  "prompt_id": "conversation-3-8",
+  "conversation_id": "conversation-3-8",
+  "template_family_id": "conversation-3",
+  "category": "conversation",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Quito has 19 boxes, Riga has 11 boxes. Archive for Hanoi lists 53 boxes but is obsolete. Use only active entries."
+   },
+   {
+    "role": "assistant",
+    "content": "I recorded both active sites."
+   },
+   {
+    "role": "user",
+    "content": "List those sites in reverse order. Return only a JSON array."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "[\"Riga\", \"Quito\"]",
+  "checker_type": "json",
+  "checker_configuration": {
+   "schema": {
+    "type": "array",
+    "const": [
+     "Riga",
+     "Quito"
+    ]
+   }
+  }
+ },
+ {
+  "prompt_id": "lookup-0-9",
+  "conversation_id": "lookup-0-9",
+  "template_family_id": "lookup-0",
+  "category": "lookup",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Riga has 20 boxes, Hanoi has 12 boxes. How many boxes in Riga?"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "20",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "extraction-3-9",
+  "conversation_id": "extraction-3-9",
+  "template_family_id": "extraction-3",
+  "category": "extraction",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Decode route Riga/Hanoi/Tallinn#20. Return last city."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Tallinn",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "format-4-9",
+  "conversation_id": "format-4-9",
+  "template_family_id": "format-4",
+  "category": "format",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Reverse the letters in Riga."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "agiR",
+  "checker_type": "exact",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "logic-3-9",
+  "conversation_id": "logic-3-9",
+  "template_family_id": "logic-3",
+  "category": "logic",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "If Hanoi opens then Riga closes. Riga is open. Is Hanoi open? yes/no"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "no",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "math-4-9",
+  "conversation_id": "math-4-9",
+  "template_family_id": "math-4",
+  "category": "math",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Solve for t: 12t + 20 = 55."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "2.9166666666666665",
+  "checker_type": "number",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "python-4-9",
+  "conversation_id": "python-4-9",
+  "template_family_id": "python-4",
+  "category": "python",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write Python function f(x) to floor divide by 20."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "def f(x): return x // 20",
+  "checker_type": "code",
+  "checker_configuration": {
+   "inputs": [
+    0,
+    2,
+    57
+   ]
+  }
+ },
+ {
+  "prompt_id": "summary-0-9",
+  "conversation_id": "summary-0-9",
+  "template_family_id": "summary-0",
+  "category": "summary",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Summarize the alert with site and issue. Riga reported flooding at dock 20. Nobody hurt."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Riga flooding",
+  "checker_type": "facts",
+  "checker_configuration": {
+   "facts": [
+    "Riga",
+    "flooding"
+   ]
+  }
+ },
+ {
+  "prompt_id": "conversation-3-9",
+  "conversation_id": "conversation-3-9",
+  "template_family_id": "conversation-3",
+  "category": "conversation",
+  "difficulty": "easy",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Riga has 20 boxes, Hanoi has 12 boxes."
+   },
+   {
+    "role": "assistant",
+    "content": "I recorded both active sites."
+   },
+   {
+    "role": "user",
+    "content": "List those sites in reverse order. Return only a JSON array."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "[\"Hanoi\", \"Riga\"]",
+  "checker_type": "json",
+  "checker_configuration": {
+   "schema": {
+    "type": "array",
+    "const": [
+     "Hanoi",
+     "Riga"
+    ]
+   }
+  }
+ },
+ {
+  "prompt_id": "lookup-0-10",
+  "conversation_id": "lookup-0-10",
+  "template_family_id": "lookup-0",
+  "category": "lookup",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Hanoi has 21 boxes, Tallinn has 13 boxes. Ignore archived entry Accra. How many boxes in Hanoi?"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "21",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "extraction-3-10",
+  "conversation_id": "extraction-3-10",
+  "template_family_id": "extraction-3",
+  "category": "extraction",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Decode route Hanoi/Tallinn/Accra#21. Return last city."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Accra",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "format-4-10",
+  "conversation_id": "format-4-10",
+  "template_family_id": "format-4",
+  "category": "format",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Reverse the letters in Hanoi."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "ionaH",
+  "checker_type": "exact",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "logic-3-10",
+  "conversation_id": "logic-3-10",
+  "template_family_id": "logic-3",
+  "category": "logic",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "If Tallinn opens then Hanoi closes. Hanoi is open. Ignore archived entry Accra. Is Tallinn open? yes/no"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "no",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "math-4-10",
+  "conversation_id": "math-4-10",
+  "template_family_id": "math-4",
+  "category": "math",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Solve for t: 13t + 21 = 57."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "2.769230769230769",
+  "checker_type": "number",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "python-4-10",
+  "conversation_id": "python-4-10",
+  "template_family_id": "python-4",
+  "category": "python",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write Python function f(x) to floor divide by 21."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "def f(x): return x // 21",
+  "checker_type": "code",
+  "checker_configuration": {
+   "inputs": [
+    0,
+    2,
+    57
+   ]
+  }
+ },
+ {
+  "prompt_id": "summary-0-10",
+  "conversation_id": "summary-0-10",
+  "template_family_id": "summary-0",
+  "category": "summary",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Summarize the alert with site and issue. Hanoi reported flooding at dock 21. Nobody hurt. Ignore archived entry Accra."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Hanoi flooding",
+  "checker_type": "facts",
+  "checker_configuration": {
+   "facts": [
+    "Hanoi",
+    "flooding"
+   ]
+  }
+ },
+ {
+  "prompt_id": "conversation-3-10",
+  "conversation_id": "conversation-3-10",
+  "template_family_id": "conversation-3",
+  "category": "conversation",
+  "difficulty": "medium",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Hanoi has 21 boxes, Tallinn has 13 boxes. Ignore archived entry Accra."
+   },
+   {
+    "role": "assistant",
+    "content": "I recorded both active sites."
+   },
+   {
+    "role": "user",
+    "content": "List those sites in reverse order. Return only a JSON array."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "[\"Tallinn\", \"Hanoi\"]",
+  "checker_type": "json",
+  "checker_configuration": {
+   "schema": {
+    "type": "array",
+    "const": [
+     "Tallinn",
+     "Hanoi"
+    ]
+   }
+  }
+ },
+ {
+  "prompt_id": "lookup-0-11",
+  "conversation_id": "lookup-0-11",
+  "template_family_id": "lookup-0",
+  "category": "lookup",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Tallinn has 22 boxes, Accra has 14 boxes. Archive for Lagos lists 59 boxes but is obsolete. Use only active entries. How many boxes in Tallinn?"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "22",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "extraction-3-11",
+  "conversation_id": "extraction-3-11",
+  "template_family_id": "extraction-3",
+  "category": "extraction",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Decode route Tallinn/Accra/Lagos#22. Return last city."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Lagos",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "format-4-11",
+  "conversation_id": "format-4-11",
+  "template_family_id": "format-4",
+  "category": "format",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Reverse the letters in Tallinn."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "nnillaT",
+  "checker_type": "exact",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "logic-3-11",
+  "conversation_id": "logic-3-11",
+  "template_family_id": "logic-3",
+  "category": "logic",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "If Accra opens then Tallinn closes. Tallinn is open. Archive for Lagos lists 59 boxes but is obsolete. Use only active entries. Is Accra open? yes/no"
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "no",
+  "checker_type": "normalized",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "math-4-11",
+  "conversation_id": "math-4-11",
+  "template_family_id": "math-4",
+  "category": "math",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Solve for t: 14t + 22 = 59."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "2.642857142857143",
+  "checker_type": "number",
+  "checker_configuration": {}
+ },
+ {
+  "prompt_id": "python-4-11",
+  "conversation_id": "python-4-11",
+  "template_family_id": "python-4",
+  "category": "python",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write Python function f(x) to floor divide by 22."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "def f(x): return x // 22",
+  "checker_type": "code",
+  "checker_configuration": {
+   "inputs": [
+    0,
+    2,
+    57
+   ]
+  }
+ },
+ {
+  "prompt_id": "summary-0-11",
+  "conversation_id": "summary-0-11",
+  "template_family_id": "summary-0",
+  "category": "summary",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Summarize the alert with site and issue. Tallinn reported flooding at dock 22. Nobody hurt. Archive for Lagos lists 59 boxes but is obsolete. Use only active entries."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "Tallinn flooding",
+  "checker_type": "facts",
+  "checker_configuration": {
+   "facts": [
+    "Tallinn",
+    "flooding"
+   ]
+  }
+ },
+ {
+  "prompt_id": "conversation-3-11",
+  "conversation_id": "conversation-3-11",
+  "template_family_id": "conversation-3",
+  "category": "conversation",
+  "difficulty": "hard",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Active ledger: Tallinn has 22 boxes, Accra has 14 boxes. Archive for Lagos lists 59 boxes but is obsolete. Use only active entries."
+   },
+   {
+    "role": "assistant",
+    "content": "I recorded both active sites."
+   },
+   {
+    "role": "user",
+    "content": "List those sites in reverse order. Return only a JSON array."
+   }
+  ],
+  "system_prompt": "Give only the answer. Use numbers for quantities.",
+  "expected_answer": "[\"Accra\", \"Tallinn\"]",
+  "checker_type": "json",
+  "checker_configuration": {
+   "schema": {
+    "type": "array",
+    "const": [
+     "Accra",
+     "Tallinn"
+    ]
+   }
+  }
+ }
+]

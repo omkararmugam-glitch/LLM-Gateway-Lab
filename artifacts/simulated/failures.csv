@@ -1,0 +1,11 @@
+simulated,scenario,router,status,model,fallback,state,errors
+True,cheap unavailable,always_cheap,200,mock-strong,True,open,['unavailable']
+True,open,always_cheap,200,mock-strong,True,open,[]
+True,recovery,always_cheap,200,mock-cheap,False,closed,[]
+True,strong unavailable,always_strong,200,mock-cheap,True,open,['unavailable']
+True,timeout,always_cheap,200,mock-cheap,False,closed,['timeout']
+True,temporary limit,always_cheap,200,mock-cheap,False,closed,['429']
+True,budget,always_cheap,402,,,closed,None
+True,saturation,always_cheap,503,,,closed,None
+True,busy,always_cheap,200,mock-cheap,False,closed,['timeout']
+True,"8 duplicates, 1 call",rule_based,200,,,,

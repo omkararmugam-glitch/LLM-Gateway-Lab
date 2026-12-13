@@ -1,0 +1,22 @@
+name: offline-lab
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements-dev.txt detect-secrets
+      - run: python -m scripts.init
+      - run: python -m scripts.check_repository
+      - run: python -m evaluation.train_router
+      - run: ruff check .
+      - run: python -m pytest -q
+      - name: Scan tracked files for credentials
+        run: python -m scripts.scan

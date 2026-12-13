@@ -1,0 +1,14 @@
+.venv/
+.env*
+!.env.example
+.vscode/
+__pycache__/
+*.db*
+*.joblib
+models/*
+artifacts/real/*
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.log
+.local/

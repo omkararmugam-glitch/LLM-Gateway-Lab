@@ -1,0 +1,882 @@
+[
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-0",
+    "kind": "exact",
+    "a": "Define linear regression",
+    "b": "Define linear regression",
+    "equivalent": true,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-0",
+    "kind": "paraphrase",
+    "a": "Define linear regression",
+    "b": "What is linear regression?",
+    "equivalent": true,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-0",
+    "kind": "equivalent",
+    "a": "Define linear regression",
+    "b": "Please define linear regression.",
+    "equivalent": true,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-0",
+    "kind": "punctuation",
+    "a": "Define linear regression",
+    "b": "Define linear regression?",
+    "equivalent": true,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-0",
+    "kind": "polite",
+    "a": "Define linear regression",
+    "b": "Please Define linear regression",
+    "equivalent": true,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-0",
+    "kind": "negation",
+    "a": "Define linear regression",
+    "b": "Do not define linear regression",
+    "equivalent": false,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-0",
+    "kind": "entity",
+    "a": "Define linear regression",
+    "b": "Define reinforcement learning",
+    "equivalent": false,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-0",
+    "kind": "number",
+    "a": "Define linear regression in 10 words",
+    "b": "Define linear regression in 11 words",
+    "equivalent": false,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "test-0",
+    "kind": "context",
+    "a": "Define linear regression",
+    "b": "Define linear regression",
+    "equivalent": false,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-0",
+    "kind": "hard",
+    "a": "Define linear regression advantages",
+    "b": "Define linear regression disadvantages",
+    "equivalent": false,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-0",
+    "kind": "intent",
+    "a": "Define linear regression vs reinforcement learning",
+    "b": "Define reinforcement learning vs linear regression",
+    "equivalent": false,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-1",
+    "kind": "exact",
+    "a": "Define reinforcement learning",
+    "b": "Define reinforcement learning",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-1",
+    "kind": "paraphrase",
+    "a": "Define reinforcement learning",
+    "b": "What is reinforcement learning?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-1",
+    "kind": "equivalent",
+    "a": "Define reinforcement learning",
+    "b": "Please define reinforcement learning.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-1",
+    "kind": "punctuation",
+    "a": "Define reinforcement learning",
+    "b": "Define reinforcement learning?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-1",
+    "kind": "polite",
+    "a": "Define reinforcement learning",
+    "b": "Please Define reinforcement learning",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-1",
+    "kind": "negation",
+    "a": "Define reinforcement learning",
+    "b": "Do not define reinforcement learning",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-1",
+    "kind": "entity",
+    "a": "Define reinforcement learning",
+    "b": "Define packet loss",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-1",
+    "kind": "number",
+    "a": "Define reinforcement learning in 10 words",
+    "b": "Define reinforcement learning in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "test-1",
+    "kind": "context",
+    "a": "Define reinforcement learning",
+    "b": "Define reinforcement learning",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-1",
+    "kind": "hard",
+    "a": "Define reinforcement learning advantages",
+    "b": "Define reinforcement learning disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-1",
+    "kind": "intent",
+    "a": "Define reinforcement learning vs packet loss",
+    "b": "Define packet loss vs reinforcement learning",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-2",
+    "kind": "exact",
+    "a": "Define packet loss",
+    "b": "Define packet loss",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-2",
+    "kind": "paraphrase",
+    "a": "Define packet loss",
+    "b": "What is packet loss?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-2",
+    "kind": "equivalent",
+    "a": "Define packet loss",
+    "b": "Please define packet loss.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-2",
+    "kind": "punctuation",
+    "a": "Define packet loss",
+    "b": "Define packet loss?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-2",
+    "kind": "polite",
+    "a": "Define packet loss",
+    "b": "Please Define packet loss",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-2",
+    "kind": "negation",
+    "a": "Define packet loss",
+    "b": "Do not define packet loss",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-2",
+    "kind": "entity",
+    "a": "Define packet loss",
+    "b": "Define merge sort",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-2",
+    "kind": "number",
+    "a": "Define packet loss in 10 words",
+    "b": "Define packet loss in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "test-2",
+    "kind": "context",
+    "a": "Define packet loss",
+    "b": "Define packet loss",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-2",
+    "kind": "hard",
+    "a": "Define packet loss advantages",
+    "b": "Define packet loss disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-2",
+    "kind": "intent",
+    "a": "Define packet loss vs merge sort",
+    "b": "Define merge sort vs packet loss",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-3",
+    "kind": "exact",
+    "a": "Define merge sort",
+    "b": "Define merge sort",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-3",
+    "kind": "paraphrase",
+    "a": "Define merge sort",
+    "b": "What is merge sort?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-3",
+    "kind": "equivalent",
+    "a": "Define merge sort",
+    "b": "Please define merge sort.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-3",
+    "kind": "punctuation",
+    "a": "Define merge sort",
+    "b": "Define merge sort?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-3",
+    "kind": "polite",
+    "a": "Define merge sort",
+    "b": "Please Define merge sort",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-3",
+    "kind": "negation",
+    "a": "Define merge sort",
+    "b": "Do not define merge sort",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-3",
+    "kind": "entity",
+    "a": "Define merge sort",
+    "b": "Define a cache hit",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-3",
+    "kind": "number",
+    "a": "Define merge sort in 10 words",
+    "b": "Define merge sort in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "test-3",
+    "kind": "context",
+    "a": "Define merge sort",
+    "b": "Define merge sort",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-3",
+    "kind": "hard",
+    "a": "Define merge sort advantages",
+    "b": "Define merge sort disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-3",
+    "kind": "intent",
+    "a": "Define merge sort vs a cache hit",
+    "b": "Define a cache hit vs merge sort",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-4",
+    "kind": "exact",
+    "a": "Define a cache hit",
+    "b": "Define a cache hit",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-4",
+    "kind": "paraphrase",
+    "a": "Define a cache hit",
+    "b": "What is a cache hit?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-4",
+    "kind": "equivalent",
+    "a": "Define a cache hit",
+    "b": "Please define a cache hit.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-4",
+    "kind": "punctuation",
+    "a": "Define a cache hit",
+    "b": "Define a cache hit?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-4",
+    "kind": "polite",
+    "a": "Define a cache hit",
+    "b": "Please Define a cache hit",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-4",
+    "kind": "negation",
+    "a": "Define a cache hit",
+    "b": "Do not define a cache hit",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-4",
+    "kind": "entity",
+    "a": "Define a cache hit",
+    "b": "Define covariate shift",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-4",
+    "kind": "number",
+    "a": "Define a cache hit in 10 words",
+    "b": "Define a cache hit in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "test-4",
+    "kind": "context",
+    "a": "Define a cache hit",
+    "b": "Define a cache hit",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-4",
+    "kind": "hard",
+    "a": "Define a cache hit advantages",
+    "b": "Define a cache hit disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-4",
+    "kind": "intent",
+    "a": "Define a cache hit vs covariate shift",
+    "b": "Define covariate shift vs a cache hit",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-5",
+    "kind": "exact",
+    "a": "Define covariate shift",
+    "b": "Define covariate shift",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-5",
+    "kind": "paraphrase",
+    "a": "Define covariate shift",
+    "b": "What is covariate shift?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-5",
+    "kind": "equivalent",
+    "a": "Define covariate shift",
+    "b": "Please define covariate shift.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-5",
+    "kind": "punctuation",
+    "a": "Define covariate shift",
+    "b": "Define covariate shift?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-5",
+    "kind": "polite",
+    "a": "Define covariate shift",
+    "b": "Please Define covariate shift",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-5",
+    "kind": "negation",
+    "a": "Define covariate shift",
+    "b": "Do not define covariate shift",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-5",
+    "kind": "entity",
+    "a": "Define covariate shift",
+    "b": "Define a foreign key",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-5",
+    "kind": "number",
+    "a": "Define covariate shift in 10 words",
+    "b": "Define covariate shift in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "test-5",
+    "kind": "context",
+    "a": "Define covariate shift",
+    "b": "Define covariate shift",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-5",
+    "kind": "hard",
+    "a": "Define covariate shift advantages",
+    "b": "Define covariate shift disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-5",
+    "kind": "intent",
+    "a": "Define covariate shift vs a foreign key",
+    "b": "Define a foreign key vs covariate shift",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-6",
+    "kind": "exact",
+    "a": "Define a foreign key",
+    "b": "Define a foreign key",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-6",
+    "kind": "paraphrase",
+    "a": "Define a foreign key",
+    "b": "What is a foreign key?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-6",
+    "kind": "equivalent",
+    "a": "Define a foreign key",
+    "b": "Please define a foreign key.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-6",
+    "kind": "punctuation",
+    "a": "Define a foreign key",
+    "b": "Define a foreign key?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-6",
+    "kind": "polite",
+    "a": "Define a foreign key",
+    "b": "Please Define a foreign key",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-6",
+    "kind": "negation",
+    "a": "Define a foreign key",
+    "b": "Do not define a foreign key",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-6",
+    "kind": "entity",
+    "a": "Define a foreign key",
+    "b": "Define index selection",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-6",
+    "kind": "number",
+    "a": "Define a foreign key in 10 words",
+    "b": "Define a foreign key in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "test-6",
+    "kind": "context",
+    "a": "Define a foreign key",
+    "b": "Define a foreign key",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-6",
+    "kind": "hard",
+    "a": "Define a foreign key advantages",
+    "b": "Define a foreign key disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-6",
+    "kind": "intent",
+    "a": "Define a foreign key vs index selection",
+    "b": "Define index selection vs a foreign key",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-7",
+    "kind": "exact",
+    "a": "Define index selection",
+    "b": "Define index selection",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-7",
+    "kind": "paraphrase",
+    "a": "Define index selection",
+    "b": "What is index selection?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-7",
+    "kind": "equivalent",
+    "a": "Define index selection",
+    "b": "Please define index selection.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-7",
+    "kind": "punctuation",
+    "a": "Define index selection",
+    "b": "Define index selection?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-7",
+    "kind": "polite",
+    "a": "Define index selection",
+    "b": "Please Define index selection",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-7",
+    "kind": "negation",
+    "a": "Define index selection",
+    "b": "Do not define index selection",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-7",
+    "kind": "entity",
+    "a": "Define index selection",
+    "b": "Define linear regression",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-7",
+    "kind": "number",
+    "a": "Define index selection in 10 words",
+    "b": "Define index selection in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "test-7",
+    "kind": "context",
+    "a": "Define index selection",
+    "b": "Define index selection",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-7",
+    "kind": "hard",
+    "a": "Define index selection advantages",
+    "b": "Define index selection disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "test-7",
+    "kind": "intent",
+    "a": "Define index selection vs linear regression",
+    "b": "Define linear regression vs index selection",
+    "equivalent": false,
+    "source_correct": true
+  }
+]

@@ -1,0 +1,882 @@
+[
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-0",
+    "kind": "exact",
+    "a": "Explain gradient descent",
+    "b": "Explain gradient descent",
+    "equivalent": true,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-0",
+    "kind": "paraphrase",
+    "a": "Explain gradient descent",
+    "b": "What is gradient descent?",
+    "equivalent": true,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-0",
+    "kind": "equivalent",
+    "a": "Explain gradient descent",
+    "b": "Please explain gradient descent.",
+    "equivalent": true,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-0",
+    "kind": "punctuation",
+    "a": "Explain gradient descent",
+    "b": "Explain gradient descent?",
+    "equivalent": true,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-0",
+    "kind": "polite",
+    "a": "Explain gradient descent",
+    "b": "Please Explain gradient descent",
+    "equivalent": true,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-0",
+    "kind": "negation",
+    "a": "Explain gradient descent",
+    "b": "Do not explain gradient descent",
+    "equivalent": false,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-0",
+    "kind": "entity",
+    "a": "Explain gradient descent",
+    "b": "Explain supervised learning",
+    "equivalent": false,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-0",
+    "kind": "number",
+    "a": "Explain gradient descent in 10 words",
+    "b": "Explain gradient descent in 11 words",
+    "equivalent": false,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "validation-0",
+    "kind": "context",
+    "a": "Explain gradient descent",
+    "b": "Explain gradient descent",
+    "equivalent": false,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-0",
+    "kind": "hard",
+    "a": "Explain gradient descent advantages",
+    "b": "Explain gradient descent disadvantages",
+    "equivalent": false,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-0",
+    "kind": "intent",
+    "a": "Explain gradient descent vs supervised learning",
+    "b": "Explain supervised learning vs gradient descent",
+    "equivalent": false,
+    "source_correct": false
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-1",
+    "kind": "exact",
+    "a": "Explain supervised learning",
+    "b": "Explain supervised learning",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-1",
+    "kind": "paraphrase",
+    "a": "Explain supervised learning",
+    "b": "What is supervised learning?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-1",
+    "kind": "equivalent",
+    "a": "Explain supervised learning",
+    "b": "Please explain supervised learning.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-1",
+    "kind": "punctuation",
+    "a": "Explain supervised learning",
+    "b": "Explain supervised learning?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-1",
+    "kind": "polite",
+    "a": "Explain supervised learning",
+    "b": "Please Explain supervised learning",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-1",
+    "kind": "negation",
+    "a": "Explain supervised learning",
+    "b": "Do not explain supervised learning",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-1",
+    "kind": "entity",
+    "a": "Explain supervised learning",
+    "b": "Explain network latency",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-1",
+    "kind": "number",
+    "a": "Explain supervised learning in 10 words",
+    "b": "Explain supervised learning in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "validation-1",
+    "kind": "context",
+    "a": "Explain supervised learning",
+    "b": "Explain supervised learning",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-1",
+    "kind": "hard",
+    "a": "Explain supervised learning advantages",
+    "b": "Explain supervised learning disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-1",
+    "kind": "intent",
+    "a": "Explain supervised learning vs network latency",
+    "b": "Explain network latency vs supervised learning",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-2",
+    "kind": "exact",
+    "a": "Explain network latency",
+    "b": "Explain network latency",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-2",
+    "kind": "paraphrase",
+    "a": "Explain network latency",
+    "b": "What is network latency?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-2",
+    "kind": "equivalent",
+    "a": "Explain network latency",
+    "b": "Please explain network latency.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-2",
+    "kind": "punctuation",
+    "a": "Explain network latency",
+    "b": "Explain network latency?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-2",
+    "kind": "polite",
+    "a": "Explain network latency",
+    "b": "Please Explain network latency",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-2",
+    "kind": "negation",
+    "a": "Explain network latency",
+    "b": "Do not explain network latency",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-2",
+    "kind": "entity",
+    "a": "Explain network latency",
+    "b": "Explain binary search",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-2",
+    "kind": "number",
+    "a": "Explain network latency in 10 words",
+    "b": "Explain network latency in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "validation-2",
+    "kind": "context",
+    "a": "Explain network latency",
+    "b": "Explain network latency",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-2",
+    "kind": "hard",
+    "a": "Explain network latency advantages",
+    "b": "Explain network latency disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-2",
+    "kind": "intent",
+    "a": "Explain network latency vs binary search",
+    "b": "Explain binary search vs network latency",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-3",
+    "kind": "exact",
+    "a": "Explain binary search",
+    "b": "Explain binary search",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-3",
+    "kind": "paraphrase",
+    "a": "Explain binary search",
+    "b": "What is binary search?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-3",
+    "kind": "equivalent",
+    "a": "Explain binary search",
+    "b": "Please explain binary search.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-3",
+    "kind": "punctuation",
+    "a": "Explain binary search",
+    "b": "Explain binary search?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-3",
+    "kind": "polite",
+    "a": "Explain binary search",
+    "b": "Please Explain binary search",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-3",
+    "kind": "negation",
+    "a": "Explain binary search",
+    "b": "Do not explain binary search",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-3",
+    "kind": "entity",
+    "a": "Explain binary search",
+    "b": "Explain a cache miss",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-3",
+    "kind": "number",
+    "a": "Explain binary search in 10 words",
+    "b": "Explain binary search in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "validation-3",
+    "kind": "context",
+    "a": "Explain binary search",
+    "b": "Explain binary search",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-3",
+    "kind": "hard",
+    "a": "Explain binary search advantages",
+    "b": "Explain binary search disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-3",
+    "kind": "intent",
+    "a": "Explain binary search vs a cache miss",
+    "b": "Explain a cache miss vs binary search",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-4",
+    "kind": "exact",
+    "a": "Explain a cache miss",
+    "b": "Explain a cache miss",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-4",
+    "kind": "paraphrase",
+    "a": "Explain a cache miss",
+    "b": "What is a cache miss?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-4",
+    "kind": "equivalent",
+    "a": "Explain a cache miss",
+    "b": "Please explain a cache miss.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-4",
+    "kind": "punctuation",
+    "a": "Explain a cache miss",
+    "b": "Explain a cache miss?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-4",
+    "kind": "polite",
+    "a": "Explain a cache miss",
+    "b": "Please Explain a cache miss",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-4",
+    "kind": "negation",
+    "a": "Explain a cache miss",
+    "b": "Do not explain a cache miss",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-4",
+    "kind": "entity",
+    "a": "Explain a cache miss",
+    "b": "Explain data drift",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-4",
+    "kind": "number",
+    "a": "Explain a cache miss in 10 words",
+    "b": "Explain a cache miss in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "validation-4",
+    "kind": "context",
+    "a": "Explain a cache miss",
+    "b": "Explain a cache miss",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-4",
+    "kind": "hard",
+    "a": "Explain a cache miss advantages",
+    "b": "Explain a cache miss disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-4",
+    "kind": "intent",
+    "a": "Explain a cache miss vs data drift",
+    "b": "Explain data drift vs a cache miss",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-5",
+    "kind": "exact",
+    "a": "Explain data drift",
+    "b": "Explain data drift",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-5",
+    "kind": "paraphrase",
+    "a": "Explain data drift",
+    "b": "What is data drift?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-5",
+    "kind": "equivalent",
+    "a": "Explain data drift",
+    "b": "Please explain data drift.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-5",
+    "kind": "punctuation",
+    "a": "Explain data drift",
+    "b": "Explain data drift?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-5",
+    "kind": "polite",
+    "a": "Explain data drift",
+    "b": "Please Explain data drift",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-5",
+    "kind": "negation",
+    "a": "Explain data drift",
+    "b": "Do not explain data drift",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-5",
+    "kind": "entity",
+    "a": "Explain data drift",
+    "b": "Explain a primary key",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-5",
+    "kind": "number",
+    "a": "Explain data drift in 10 words",
+    "b": "Explain data drift in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "validation-5",
+    "kind": "context",
+    "a": "Explain data drift",
+    "b": "Explain data drift",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-5",
+    "kind": "hard",
+    "a": "Explain data drift advantages",
+    "b": "Explain data drift disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-5",
+    "kind": "intent",
+    "a": "Explain data drift vs a primary key",
+    "b": "Explain a primary key vs data drift",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-6",
+    "kind": "exact",
+    "a": "Explain a primary key",
+    "b": "Explain a primary key",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-6",
+    "kind": "paraphrase",
+    "a": "Explain a primary key",
+    "b": "What is a primary key?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-6",
+    "kind": "equivalent",
+    "a": "Explain a primary key",
+    "b": "Please explain a primary key.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-6",
+    "kind": "punctuation",
+    "a": "Explain a primary key",
+    "b": "Explain a primary key?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-6",
+    "kind": "polite",
+    "a": "Explain a primary key",
+    "b": "Please Explain a primary key",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-6",
+    "kind": "negation",
+    "a": "Explain a primary key",
+    "b": "Do not explain a primary key",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-6",
+    "kind": "entity",
+    "a": "Explain a primary key",
+    "b": "Explain query planning",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-6",
+    "kind": "number",
+    "a": "Explain a primary key in 10 words",
+    "b": "Explain a primary key in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "validation-6",
+    "kind": "context",
+    "a": "Explain a primary key",
+    "b": "Explain a primary key",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-6",
+    "kind": "hard",
+    "a": "Explain a primary key advantages",
+    "b": "Explain a primary key disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-6",
+    "kind": "intent",
+    "a": "Explain a primary key vs query planning",
+    "b": "Explain query planning vs a primary key",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-7",
+    "kind": "exact",
+    "a": "Explain query planning",
+    "b": "Explain query planning",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-7",
+    "kind": "paraphrase",
+    "a": "Explain query planning",
+    "b": "What is query planning?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-7",
+    "kind": "equivalent",
+    "a": "Explain query planning",
+    "b": "Please explain query planning.",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-7",
+    "kind": "punctuation",
+    "a": "Explain query planning",
+    "b": "Explain query planning?",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-7",
+    "kind": "polite",
+    "a": "Explain query planning",
+    "b": "Please Explain query planning",
+    "equivalent": true,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-7",
+    "kind": "negation",
+    "a": "Explain query planning",
+    "b": "Do not explain query planning",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-7",
+    "kind": "entity",
+    "a": "Explain query planning",
+    "b": "Explain gradient descent",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-7",
+    "kind": "number",
+    "a": "Explain query planning in 10 words",
+    "b": "Explain query planning in 11 words",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "expert",
+    "family": "validation-7",
+    "kind": "context",
+    "a": "Explain query planning",
+    "b": "Explain query planning",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-7",
+    "kind": "hard",
+    "a": "Explain query planning advantages",
+    "b": "Explain query planning disadvantages",
+    "equivalent": false,
+    "source_correct": true
+  },
+  {
+    "context_a": "beginner",
+    "context_b": "beginner",
+    "family": "validation-7",
+    "kind": "intent",
+    "a": "Explain query planning vs gradient descent",
+    "b": "Explain gradient descent vs query planning",
+    "equivalent": false,
+    "source_correct": true
+  }
+]

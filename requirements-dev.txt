@@ -1,0 +1,10 @@
+-r requirements.txt
+ipykernel>=6
+nbclient>=0.10
+nbformat>=5
+notebook>=7
+pytest>=8,<10
+pytest-asyncio>=1,<2
+ruff>=0.12
+pytest-socket
+detect-secrets>=1.5,<2

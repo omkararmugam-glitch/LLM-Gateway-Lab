@@ -1,0 +1,140 @@
+{
+  "id": "6e12c407bb954faaa3aa5860ad921913",
+  "date": "2026-12-13T15:05:13.889767+00:00",
+  "mode": "mock",
+  "simulated": true,
+  "seed": 42,
+  "dataset_hash": "ca3a66aa6341c1036e6574eac724a9b05eeb73090cb901dc34f50e4af256e82b",
+  "config": {
+    "mock": {
+      "cheap": {
+        "quality": [
+          0.96,
+          0.72,
+          0.42
+        ],
+        "delay_ms": [
+          8,
+          24
+        ]
+      },
+      "strong": {
+        "quality": [
+          0.99,
+          0.94,
+          0.82
+        ],
+        "delay_ms": [
+          28,
+          65
+        ]
+      },
+      "penalty": {
+        "math": 0.09,
+        "logic": 0.12,
+        "python": 0.15,
+        "summary": 0.04,
+        "conversation": 0.05
+      },
+      "failure_probability": 0.0
+    },
+    "pricing": {
+      "version": 1,
+      "source": "synthetic USD per million tokens",
+      "cheap": [
+        0.2,
+        0.6
+      ],
+      "strong": [
+        3,
+        9
+      ],
+      "real": {}
+    },
+    "routing": {
+      "length": 160,
+      "tokens": 45,
+      "turns": 2,
+      "min_score": 2
+    },
+    "cache": {
+      "version": 1,
+      "threshold": 0.95,
+      "ttl": 600,
+      "capacity": 500,
+      "max_temperature": 0.2
+    },
+    "evaluation": {
+      "margin": 0.05,
+      "bootstrap": 2000,
+      "thresholds": [
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.92,
+        0.95,
+        0.98
+      ]
+    }
+  },
+  "limitations": "Buffered simulation. Eight-character chunks approximate token events.",
+  "results": [
+    {
+      "simulated": true,
+      "router": "cascade",
+      "cancel": false,
+      "ttft_ms": 26.889100001426414,
+      "inter_chunk_ms": 0.092488461702417,
+      "total_ms": 35.2310000162106,
+      "next_cache": "exact"
+    },
+    {
+      "simulated": true,
+      "router": "cascade",
+      "cancel": false,
+      "ttft_ms": 42.45649999938905,
+      "inter_chunk_ms": 0.083240384321051,
+      "total_ms": 50.05259998142719,
+      "next_cache": "exact"
+    },
+    {
+      "simulated": true,
+      "router": "cascade",
+      "cancel": false,
+      "ttft_ms": 44.77870001574047,
+      "inter_chunk_ms": 0.244151922883108,
+      "total_ms": 64.84630002523772,
+      "next_cache": "exact"
+    },
+    {
+      "simulated": true,
+      "router": "cascade",
+      "cancel": true,
+      "ttft_ms": 44.09989999840036,
+      "inter_chunk_ms": null,
+      "total_ms": 45.783800014760345,
+      "next_cache": "miss"
+    },
+    {
+      "simulated": true,
+      "router": "cascade",
+      "cancel": true,
+      "ttft_ms": 56.09659999026917,
+      "inter_chunk_ms": null,
+      "total_ms": 57.27839999599382,
+      "next_cache": "miss"
+    },
+    {
+      "simulated": true,
+      "router": "cascade",
+      "cancel": true,
+      "ttft_ms": 29.873000021325424,
+      "inter_chunk_ms": null,
+      "total_ms": 31.739800004288554,
+      "next_cache": "miss"
+    }
+  ],
+  "n": 6
+}

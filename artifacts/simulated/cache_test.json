@@ -1,0 +1,1763 @@
+{
+  "id": "17f9693d158a494fb54b17d48ce372a1",
+  "date": "2026-12-13T15:10:16.866099+00:00",
+  "mode": "mock",
+  "simulated": true,
+  "seed": 42,
+  "dataset_hash": "f68e37bea38d61310f5b8bc9aac51553c362b182f5b6be2d0d35de2d565e2601",
+  "config": {
+    "mock": {
+      "cheap": {
+        "quality": [
+          0.96,
+          0.72,
+          0.42
+        ],
+        "delay_ms": [
+          8,
+          24
+        ]
+      },
+      "strong": {
+        "quality": [
+          0.99,
+          0.94,
+          0.82
+        ],
+        "delay_ms": [
+          28,
+          65
+        ]
+      },
+      "penalty": {
+        "math": 0.09,
+        "logic": 0.12,
+        "python": 0.15,
+        "summary": 0.04,
+        "conversation": 0.05
+      },
+      "failure_probability": 0.0
+    },
+    "pricing": {
+      "version": 1,
+      "source": "synthetic USD per million tokens",
+      "cheap": [
+        0.2,
+        0.6
+      ],
+      "strong": [
+        3,
+        9
+      ],
+      "real": {}
+    },
+    "routing": {
+      "length": 160,
+      "tokens": 45,
+      "turns": 2,
+      "min_score": 2
+    },
+    "cache": {
+      "version": 1,
+      "threshold": 0.95,
+      "ttl": 600,
+      "capacity": 500,
+      "max_temperature": 0.2
+    },
+    "evaluation": {
+      "margin": 0.05,
+      "bootstrap": 2000,
+      "thresholds": [
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.92,
+        0.95,
+        0.98
+      ]
+    }
+  },
+  "limitations": "Pair replay with seeded incorrect source labels. Estimated avoidance from measured mock generation minus matching time, excluding storage/network.",
+  "results": [
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.7,
+      "f1": 0.787878787878788,
+      "wrong_matches": 0,
+      "bad_source": 4,
+      "avoided_usd": 0.0002778,
+      "reduction_ms": 6.517447728004878,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.204545454545455,
+      "semantic_ci": [
+        0.133487263768737,
+        0.300319639260517
+      ],
+      "hit": 0.295454545454546,
+      "hit_ci": [
+        0.210308599468923,
+        0.397711564166715
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.871271078140785,
+        1
+      ],
+      "recall": 0.65,
+      "recall_ci": [
+        0.495058808372577,
+        0.778654711268237
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.153846153846154,
+      "wrong_hit_ci": [
+        0.061500337235784,
+        0.335311993282135
+      ],
+      "incorrect": 0.045454545454545,
+      "incorrect_ci": [
+        0.017816249235907,
+        0.111117447732177
+      ],
+      "semantic_wrong": 0.0,
+      "semantic_wrong_ci": [
+        0,
+        0.175879223646658
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.75,
+      "f1": 0.73015873015873,
+      "wrong_matches": 0,
+      "bad_source": 3,
+      "avoided_usd": 0.0002448,
+      "reduction_ms": 5.651229546029671,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.170454545454545,
+      "semantic_ci": [
+        0.106108221156327,
+        0.262368709145534
+      ],
+      "hit": 0.261363636363636,
+      "hit_ci": [
+        0.180932391199358,
+        0.361757799708886
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.856883381549573,
+        1
+      ],
+      "recall": 0.575,
+      "recall_ci": [
+        0.421950685419911,
+        0.714906074400496
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.130434782608696,
+      "wrong_hit_ci": [
+        0.045376590936312,
+        0.32127482270096
+      ],
+      "incorrect": 0.034090909090909,
+      "incorrect_ci": [
+        0.011660997199585,
+        0.0954960421927
+      ],
+      "semantic_wrong": 0.0,
+      "semantic_wrong_ci": [
+        0,
+        0.203883301035849
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.8,
+      "f1": 0.571428571428571,
+      "wrong_matches": 0,
+      "bad_source": 3,
+      "avoided_usd": 0.000168,
+      "reduction_ms": 3.729486364715161,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.090909090909091,
+      "semantic_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "hit": 0.181818181818182,
+      "hit_ci": [
+        0.115130997669421,
+        0.275122590208238
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.806392319465564,
+        1
+      ],
+      "recall": 0.4,
+      "recall_ci": [
+        0.263483256842919,
+        0.554041063396538
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.1875,
+      "wrong_hit_ci": [
+        0.065915990714281,
+        0.430088809619741
+      ],
+      "incorrect": 0.034090909090909,
+      "incorrect_ci": [
+        0.011660997199585,
+        0.0954960421927
+      ],
+      "semantic_wrong": 0.0,
+      "semantic_wrong_ci": [
+        0,
+        0.32440756488388
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.85,
+      "f1": 0.4,
+      "wrong_matches": 0,
+      "bad_source": 2,
+      "avoided_usd": 0.000103,
+      "reduction_ms": 2.213242046392142,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.022727272727273,
+      "semantic_ci": [
+        0.006254928263812,
+        0.079125453552676
+      ],
+      "hit": 0.113636363636364,
+      "hit_ci": [
+        0.062908003751014,
+        0.196685638671858
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.722467200137111,
+        1.0
+      ],
+      "recall": 0.25,
+      "recall_ci": [
+        0.141871186390963,
+        0.40193961420768
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.2,
+      "wrong_hit_ci": [
+        0.056682151454375,
+        0.509837528463358
+      ],
+      "incorrect": 0.022727272727273,
+      "incorrect_ci": [
+        0.006254928263812,
+        0.079125453552676
+      ],
+      "semantic_wrong": 0.0,
+      "semantic_wrong_ci": [
+        0,
+        0.657619772493347
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.9,
+      "f1": 0.333333333333333,
+      "wrong_matches": 0,
+      "bad_source": 1,
+      "avoided_usd": 8.04e-05,
+      "reduction_ms": 1.682419319298457,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.0,
+      "semantic_ci": [
+        0,
+        0.041827066664892
+      ],
+      "hit": 0.090909090909091,
+      "hit_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.67559243511612,
+        1
+      ],
+      "recall": 0.2,
+      "recall_ci": [
+        0.104999897254377,
+        0.347573063463995
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.125,
+      "wrong_hit_ci": [
+        0.022417491450057,
+        0.470888182212853
+      ],
+      "incorrect": 0.011363636363636,
+      "incorrect_ci": [
+        0.002008785317704,
+        0.061594938922986
+      ],
+      "semantic_wrong": null,
+      "semantic_wrong_ci": [
+        null,
+        null
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.92,
+      "f1": 0.333333333333333,
+      "wrong_matches": 0,
+      "bad_source": 1,
+      "avoided_usd": 8.04e-05,
+      "reduction_ms": 1.682419319298457,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.0,
+      "semantic_ci": [
+        0,
+        0.041827066664892
+      ],
+      "hit": 0.090909090909091,
+      "hit_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.67559243511612,
+        1
+      ],
+      "recall": 0.2,
+      "recall_ci": [
+        0.104999897254377,
+        0.347573063463995
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.125,
+      "wrong_hit_ci": [
+        0.022417491450057,
+        0.470888182212853
+      ],
+      "incorrect": 0.011363636363636,
+      "incorrect_ci": [
+        0.002008785317704,
+        0.061594938922986
+      ],
+      "semantic_wrong": null,
+      "semantic_wrong_ci": [
+        null,
+        null
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.95,
+      "f1": 0.333333333333333,
+      "wrong_matches": 0,
+      "bad_source": 1,
+      "avoided_usd": 8.04e-05,
+      "reduction_ms": 1.682419319298457,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.0,
+      "semantic_ci": [
+        0,
+        0.041827066664892
+      ],
+      "hit": 0.090909090909091,
+      "hit_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.67559243511612,
+        1
+      ],
+      "recall": 0.2,
+      "recall_ci": [
+        0.104999897254377,
+        0.347573063463995
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.125,
+      "wrong_hit_ci": [
+        0.022417491450057,
+        0.470888182212853
+      ],
+      "incorrect": 0.011363636363636,
+      "incorrect_ci": [
+        0.002008785317704,
+        0.061594938922986
+      ],
+      "semantic_wrong": null,
+      "semantic_wrong_ci": [
+        null,
+        null
+      ]
+    },
+    {
+      "simulated": true,
+      "n": 88,
+      "threshold": 0.98,
+      "f1": 0.333333333333333,
+      "wrong_matches": 0,
+      "bad_source": 1,
+      "avoided_usd": 8.04e-05,
+      "reduction_ms": 1.682419319298457,
+      "exact": 0.090909090909091,
+      "exact_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "semantic": 0.0,
+      "semantic_ci": [
+        0,
+        0.041827066664892
+      ],
+      "hit": 0.090909090909091,
+      "hit_ci": [
+        0.046786421476167,
+        0.169253905795108
+      ],
+      "precision": 1.0,
+      "precision_ci": [
+        0.67559243511612,
+        1
+      ],
+      "recall": 0.2,
+      "recall_ci": [
+        0.104999897254377,
+        0.347573063463995
+      ],
+      "false_positive": 0.0,
+      "false_positive_ci": [
+        6.42472096588827e-18,
+        0.074100129666118
+      ],
+      "wrong_hit": 0.125,
+      "wrong_hit_ci": [
+        0.022417491450057,
+        0.470888182212853
+      ],
+      "incorrect": 0.011363636363636,
+      "incorrect_ci": [
+        0.002008785317704,
+        0.061594938922986
+      ],
+      "semantic_wrong": null,
+      "semantic_wrong_ci": [
+        null,
+        null
+      ]
+    }
+  ],
+  "method": "tf-idf",
+  "selected": 0.7,
+  "n": 88,
+  "router": "always_cheap",
+  "pairs": [
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-0",
+      "kind": "exact",
+      "a": "Define linear regression",
+      "b": "Define linear regression",
+      "equivalent": true,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.000400003045797348,
+      "latency": 34.39210000215098,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-0",
+      "kind": "paraphrase",
+      "a": "Define linear regression",
+      "b": "What is linear regression?",
+      "equivalent": true,
+      "source_correct": false,
+      "score": 0.5328604045054508,
+      "lookup": 1.3108999992255121,
+      "latency": 33.861500007333234,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-0",
+      "kind": "equivalent",
+      "a": "Define linear regression",
+      "b": "Please define linear regression.",
+      "equivalent": true,
+      "source_correct": false,
+      "score": 0.720757821603107,
+      "lookup": 1.2290000158827752,
+      "latency": 13.87090000207536,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-0",
+      "kind": "punctuation",
+      "a": "Define linear regression",
+      "b": "Define linear regression?",
+      "equivalent": true,
+      "source_correct": false,
+      "score": 0.8639134205631612,
+      "lookup": 1.0061000066343695,
+      "latency": 32.5347000034526,
+      "cost": 1.0600000000000002e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-0",
+      "kind": "polite",
+      "a": "Define linear regression",
+      "b": "Please Define linear regression",
+      "equivalent": true,
+      "source_correct": false,
+      "score": 0.8158976343493545,
+      "lookup": 1.0005999938584864,
+      "latency": 16.20000001275912,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-0",
+      "kind": "negation",
+      "a": "Define linear regression",
+      "b": "Do not define linear regression",
+      "equivalent": false,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.01379998866468668,
+      "latency": 16.677900013746694,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-0",
+      "kind": "entity",
+      "a": "Define linear regression",
+      "b": "Define reinforcement learning",
+      "equivalent": false,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.015199999324977398,
+      "latency": 30.772300000535324,
+      "cost": 1.1400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-0",
+      "kind": "number",
+      "a": "Define linear regression in 10 words",
+      "b": "Define linear regression in 11 words",
+      "equivalent": false,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.01400001929141581,
+      "latency": 35.81370000028983,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "test-0",
+      "kind": "context",
+      "a": "Define linear regression",
+      "b": "Define linear regression",
+      "equivalent": false,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.000400003045797348,
+      "latency": 32.70310000516474,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-0",
+      "kind": "hard",
+      "a": "Define linear regression advantages",
+      "b": "Define linear regression disadvantages",
+      "equivalent": false,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.021799991372972727,
+      "latency": 18.195200012996793,
+      "cost": 1.36e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-0",
+      "kind": "intent",
+      "a": "Define linear regression vs reinforcement learning",
+      "b": "Define reinforcement learning vs linear regression",
+      "equivalent": false,
+      "source_correct": false,
+      "score": -1,
+      "lookup": 0.01729998621158302,
+      "latency": 30.228999996325,
+      "cost": 1.6e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-1",
+      "kind": "exact",
+      "a": "Define reinforcement learning",
+      "b": "Define reinforcement learning",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.0006999762263149023,
+      "latency": 20.89329998125322,
+      "cost": 1.1400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-1",
+      "kind": "paraphrase",
+      "a": "Define reinforcement learning",
+      "b": "What is reinforcement learning?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.6029748160380561,
+      "lookup": 1.7170999781228602,
+      "latency": 13.603699975647032,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-1",
+      "kind": "equivalent",
+      "a": "Define reinforcement learning",
+      "b": "Please define reinforcement learning.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.7658282890022556,
+      "lookup": 1.1647999926935881,
+      "latency": 13.628199987579137,
+      "cost": 1.3e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-1",
+      "kind": "punctuation",
+      "a": "Define reinforcement learning",
+      "b": "Define reinforcement learning?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8865178039130651,
+      "lookup": 1.25940001453273,
+      "latency": 14.177699980791658,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-1",
+      "kind": "polite",
+      "a": "Define reinforcement learning",
+      "b": "Please Define reinforcement learning",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8491165344802849,
+      "lookup": 0.8525000012014061,
+      "latency": 19.992399989860132,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-1",
+      "kind": "negation",
+      "a": "Define reinforcement learning",
+      "b": "Do not define reinforcement learning",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.016400008462369442,
+      "latency": 32.763399998657405,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-1",
+      "kind": "entity",
+      "a": "Define reinforcement learning",
+      "b": "Define packet loss",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.02579999272711575,
+      "latency": 28.445800009649247,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-1",
+      "kind": "number",
+      "a": "Define reinforcement learning in 10 words",
+      "b": "Define reinforcement learning in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.014899997040629387,
+      "latency": 20.95710000139661,
+      "cost": 1.3799999999999998e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "test-1",
+      "kind": "context",
+      "a": "Define reinforcement learning",
+      "b": "Define reinforcement learning",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000700005330145359,
+      "latency": 33.39430000050925,
+      "cost": 1.1400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-1",
+      "kind": "hard",
+      "a": "Define reinforcement learning advantages",
+      "b": "Define reinforcement learning disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.02269999822601676,
+      "latency": 16.289299994241446,
+      "cost": 1.4400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-1",
+      "kind": "intent",
+      "a": "Define reinforcement learning vs packet loss",
+      "b": "Define packet loss vs reinforcement learning",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.012300006346777081,
+      "latency": 17.33060000697151,
+      "cost": 1.4400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-2",
+      "kind": "exact",
+      "a": "Define packet loss",
+      "b": "Define packet loss",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000400003045797348,
+      "latency": 33.040400012396276,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-2",
+      "kind": "paraphrase",
+      "a": "Define packet loss",
+      "b": "What is packet loss?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.3713135259667129,
+      "lookup": 1.1223999899812043,
+      "latency": 32.14150000712834,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-2",
+      "kind": "equivalent",
+      "a": "Define packet loss",
+      "b": "Please define packet loss.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.6316266723227036,
+      "lookup": 0.9203999943565577,
+      "latency": 34.29640000103973,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-2",
+      "kind": "punctuation",
+      "a": "Define packet loss",
+      "b": "Define packet loss?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8037311277734124,
+      "lookup": 1.448700000764802,
+      "latency": 28.60980000696145,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-2",
+      "kind": "polite",
+      "a": "Define packet loss",
+      "b": "Please Define packet loss",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.7538333713687063,
+      "lookup": 1.667700009420514,
+      "latency": 29.738399985944852,
+      "cost": 1.0600000000000002e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-2",
+      "kind": "negation",
+      "a": "Define packet loss",
+      "b": "Do not define packet loss",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.012800010154023767,
+      "latency": 20.559900003718212,
+      "cost": 1.0600000000000002e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-2",
+      "kind": "entity",
+      "a": "Define packet loss",
+      "b": "Define merge sort",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.022599997464567423,
+      "latency": 16.818299976876006,
+      "cost": 9e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-2",
+      "kind": "number",
+      "a": "Define packet loss in 10 words",
+      "b": "Define packet loss in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.0137000170070678,
+      "latency": 30.50330001860857,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "test-2",
+      "kind": "context",
+      "a": "Define packet loss",
+      "b": "Define packet loss",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000400003045797348,
+      "latency": 34.5388000132516,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-2",
+      "kind": "hard",
+      "a": "Define packet loss advantages",
+      "b": "Define packet loss disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.025200017262250185,
+      "latency": 16.770600021118298,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-2",
+      "kind": "intent",
+      "a": "Define packet loss vs merge sort",
+      "b": "Define merge sort vs packet loss",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.020700012100860476,
+      "latency": 18.44760001404211,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-3",
+      "kind": "exact",
+      "a": "Define merge sort",
+      "b": "Define merge sort",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000600004568696022,
+      "latency": 15.558800019789487,
+      "cost": 9e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-3",
+      "kind": "paraphrase",
+      "a": "Define merge sort",
+      "b": "What is merge sort?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.3360969272762573,
+      "lookup": 1.4253999979700893,
+      "latency": 14.713300013681874,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-3",
+      "kind": "equivalent",
+      "a": "Define merge sort",
+      "b": "Please define merge sort.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.612870159929545,
+      "lookup": 1.2069000222254544,
+      "latency": 33.85209999396466,
+      "cost": 1.0600000000000002e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-3",
+      "kind": "punctuation",
+      "a": "Define merge sort",
+      "b": "Define merge sort?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.789774663634357,
+      "lookup": 1.2781000114046037,
+      "latency": 14.422999985981733,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-3",
+      "kind": "polite",
+      "a": "Define merge sort",
+      "b": "Please Define merge sort",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.7406279644120334,
+      "lookup": 1.3864999928046018,
+      "latency": 32.11410000221804,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-3",
+      "kind": "negation",
+      "a": "Define merge sort",
+      "b": "Do not define merge sort",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.006299989763647318,
+      "latency": 34.1601999825798,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-3",
+      "kind": "entity",
+      "a": "Define merge sort",
+      "b": "Define a cache hit",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.023200002033263445,
+      "latency": 15.961900004185736,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-3",
+      "kind": "number",
+      "a": "Define merge sort in 10 words",
+      "b": "Define merge sort in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.014599994756281376,
+      "latency": 32.80909999739379,
+      "cost": 1.1400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "test-3",
+      "kind": "context",
+      "a": "Define merge sort",
+      "b": "Define merge sort",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000400003045797348,
+      "latency": 16.063100018072873,
+      "cost": 9e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-3",
+      "kind": "hard",
+      "a": "Define merge sort advantages",
+      "b": "Define merge sort disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.0219999928958714,
+      "latency": 18.514700001105666,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-3",
+      "kind": "intent",
+      "a": "Define merge sort vs a cache hit",
+      "b": "Define a cache hit vs merge sort",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.01960000372491777,
+      "latency": 31.838900002185255,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-4",
+      "kind": "exact",
+      "a": "Define a cache hit",
+      "b": "Define a cache hit",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000300002284348011,
+      "latency": 15.911399998003617,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-4",
+      "kind": "paraphrase",
+      "a": "Define a cache hit",
+      "b": "What is a cache hit?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.310342278259672,
+      "lookup": 1.2459999998100102,
+      "latency": 32.958900002995506,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-4",
+      "kind": "equivalent",
+      "a": "Define a cache hit",
+      "b": "Please define a cache hit.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.5992120946456947,
+      "lookup": 0.9923999896273017,
+      "latency": 14.190100017003715,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-4",
+      "kind": "punctuation",
+      "a": "Define a cache hit",
+      "b": "Define a cache hit?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.7793096767205367,
+      "lookup": 0.8587000193074346,
+      "latency": 17.594999982975423,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-4",
+      "kind": "polite",
+      "a": "Define a cache hit",
+      "b": "Please Define a cache hit",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.7309851535598125,
+      "lookup": 0.8313000143971294,
+      "latency": 30.242200009524822,
+      "cost": 1.0600000000000002e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-4",
+      "kind": "negation",
+      "a": "Define a cache hit",
+      "b": "Do not define a cache hit",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.021799991372972727,
+      "latency": 14.42190000670962,
+      "cost": 1.0600000000000002e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-4",
+      "kind": "entity",
+      "a": "Define a cache hit",
+      "b": "Define covariate shift",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.029699993319809437,
+      "latency": 21.947800007183105,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-4",
+      "kind": "number",
+      "a": "Define a cache hit in 10 words",
+      "b": "Define a cache hit in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.02609999501146376,
+      "latency": 33.73179998015985,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "test-4",
+      "kind": "context",
+      "a": "Define a cache hit",
+      "b": "Define a cache hit",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.001200009137392044,
+      "latency": 15.8264999918174,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-4",
+      "kind": "hard",
+      "a": "Define a cache hit advantages",
+      "b": "Define a cache hit disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.029199989512562752,
+      "latency": 32.993200002238154,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-4",
+      "kind": "intent",
+      "a": "Define a cache hit vs covariate shift",
+      "b": "Define covariate shift vs a cache hit",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.023200002033263445,
+      "latency": 16.803900012746453,
+      "cost": 1.3e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-5",
+      "kind": "exact",
+      "a": "Define covariate shift",
+      "b": "Define covariate shift",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.0003999739419668913,
+      "latency": 16.693800018401816,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-5",
+      "kind": "paraphrase",
+      "a": "Define covariate shift",
+      "b": "What is covariate shift?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.4813584526328442,
+      "lookup": 1.2134999851696193,
+      "latency": 15.28120000148192,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-5",
+      "kind": "equivalent",
+      "a": "Define covariate shift",
+      "b": "Please define covariate shift.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.6909941423603989,
+      "lookup": 0.9102999756578356,
+      "latency": 32.46499999659136,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-5",
+      "kind": "punctuation",
+      "a": "Define covariate shift",
+      "b": "Define covariate shift?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8448951934138226,
+      "lookup": 1.3716999965254217,
+      "latency": 31.902400020044297,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-5",
+      "kind": "polite",
+      "a": "Define covariate shift",
+      "b": "Please Define covariate shift",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.795310662843817,
+      "lookup": 1.0102999804075807,
+      "latency": 33.25320000294596,
+      "cost": 1.1400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-5",
+      "kind": "negation",
+      "a": "Define covariate shift",
+      "b": "Do not define covariate shift",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.031899980967864394,
+      "latency": 16.59529999596998,
+      "cost": 1.1400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-5",
+      "kind": "entity",
+      "a": "Define covariate shift",
+      "b": "Define a foreign key",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.016300007700920105,
+      "latency": 18.325499986531213,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-5",
+      "kind": "number",
+      "a": "Define covariate shift in 10 words",
+      "b": "Define covariate shift in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.021899992134422064,
+      "latency": 32.0662000158336,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "test-5",
+      "kind": "context",
+      "a": "Define covariate shift",
+      "b": "Define covariate shift",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000700005330145359,
+      "latency": 16.76420000148937,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-5",
+      "kind": "hard",
+      "a": "Define covariate shift advantages",
+      "b": "Define covariate shift disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.015600002370774746,
+      "latency": 31.022600014694035,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-5",
+      "kind": "intent",
+      "a": "Define covariate shift vs a foreign key",
+      "b": "Define a foreign key vs covariate shift",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.019700004486367106,
+      "latency": 18.1968999968376,
+      "cost": 1.36e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-6",
+      "kind": "exact",
+      "a": "Define a foreign key",
+      "b": "Define a foreign key",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000600004568696022,
+      "latency": 31.559299997752532,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-6",
+      "kind": "paraphrase",
+      "a": "Define a foreign key",
+      "b": "What is a foreign key?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.38223656965877456,
+      "lookup": 1.0392999975010753,
+      "latency": 14.680699998280033,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-6",
+      "kind": "equivalent",
+      "a": "Define a foreign key",
+      "b": "Please define a foreign key.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.6374653272042329,
+      "lookup": 0.9554999996908009,
+      "latency": 17.00280001387,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-6",
+      "kind": "punctuation",
+      "a": "Define a foreign key",
+      "b": "Define a foreign key?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8079795853720652,
+      "lookup": 1.3354999828152359,
+      "latency": 14.225499995518476,
+      "cost": 9.800000000000001e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-6",
+      "kind": "polite",
+      "a": "Define a foreign key",
+      "b": "Please Define a foreign key",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.7579348081429637,
+      "lookup": 0.9221000073011965,
+      "latency": 35.21309999632649,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-6",
+      "kind": "negation",
+      "a": "Define a foreign key",
+      "b": "Do not define a foreign key",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.016400008462369442,
+      "latency": 33.01600000122562,
+      "cost": 1.12e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-6",
+      "kind": "entity",
+      "a": "Define a foreign key",
+      "b": "Define index selection",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.03279998782090843,
+      "latency": 17.056599986972287,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-6",
+      "kind": "number",
+      "a": "Define a foreign key in 10 words",
+      "b": "Define a foreign key in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.014999997802078724,
+      "latency": 31.47839999292046,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "test-6",
+      "kind": "context",
+      "a": "Define a foreign key",
+      "b": "Define a foreign key",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000800006091594696,
+      "latency": 33.821200020611286,
+      "cost": 9.6e-06
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-6",
+      "kind": "hard",
+      "a": "Define a foreign key advantages",
+      "b": "Define a foreign key disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.02680000034160912,
+      "latency": 15.07689998834394,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-6",
+      "kind": "intent",
+      "a": "Define a foreign key vs index selection",
+      "b": "Define index selection vs a foreign key",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.0185999961104244,
+      "latency": 17.7970000077039,
+      "cost": 1.36e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-7",
+      "kind": "exact",
+      "a": "Define index selection",
+      "b": "Define index selection",
+      "equivalent": true,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.001100008375942707,
+      "latency": 18.066999997245148,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-7",
+      "kind": "paraphrase",
+      "a": "Define index selection",
+      "b": "What is index selection?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.4813584526328442,
+      "lookup": 1.3937999901827425,
+      "latency": 30.333800008520484,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-7",
+      "kind": "equivalent",
+      "a": "Define index selection",
+      "b": "Please define index selection.",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.6909941423603989,
+      "lookup": 1.0550000006332994,
+      "latency": 16.430699994089082,
+      "cost": 1.2e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-7",
+      "kind": "punctuation",
+      "a": "Define index selection",
+      "b": "Define index selection?",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.8448951934138226,
+      "lookup": 1.0288999765180051,
+      "latency": 22.49939998728223,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-7",
+      "kind": "polite",
+      "a": "Define index selection",
+      "b": "Please Define index selection",
+      "equivalent": true,
+      "source_correct": true,
+      "score": 0.795310662843817,
+      "lookup": 1.0831000108737499,
+      "latency": 25.262500013923272,
+      "cost": 1.1400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-7",
+      "kind": "negation",
+      "a": "Define index selection",
+      "b": "Do not define index selection",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.01990000600926578,
+      "latency": 15.932800015434623,
+      "cost": 1.1400000000000001e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-7",
+      "kind": "entity",
+      "a": "Define index selection",
+      "b": "Define linear regression",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.014999997802078724,
+      "latency": 33.30840001581237,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-7",
+      "kind": "number",
+      "a": "Define index selection in 10 words",
+      "b": "Define index selection in 11 words",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.023800006601959467,
+      "latency": 31.041599984746426,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "expert",
+      "family": "test-7",
+      "kind": "context",
+      "a": "Define index selection",
+      "b": "Define index selection",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.000400003045797348,
+      "latency": 19.731000007595867,
+      "cost": 1.04e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-7",
+      "kind": "hard",
+      "a": "Define index selection advantages",
+      "b": "Define index selection disadvantages",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.027400004910305142,
+      "latency": 33.11260000918992,
+      "cost": 1.28e-05
+    },
+    {
+      "context_a": "beginner",
+      "context_b": "beginner",
+      "family": "test-7",
+      "kind": "intent",
+      "a": "Define index selection vs linear regression",
+      "b": "Define linear regression vs index selection",
+      "equivalent": false,
+      "source_correct": true,
+      "score": -1,
+      "lookup": 0.02379997749812901,
+      "latency": 34.2501999984961,
+      "cost": 1.4400000000000001e-05
+    }
+  ]
+}

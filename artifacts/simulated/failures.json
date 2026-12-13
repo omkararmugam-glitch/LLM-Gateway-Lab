@@ -1,0 +1,186 @@
+{
+  "id": "2e9c0684974f48fab8ee93fc860217f0",
+  "date": "2026-12-13T15:04:06.983471+00:00",
+  "mode": "mock",
+  "simulated": true,
+  "seed": 42,
+  "dataset_hash": "3d1c5d48cad0c8afaf53d2575e846e37f5c8b61c51b8261751dc0d4c6a54542f",
+  "config": {
+    "mock": {
+      "cheap": {
+        "quality": [
+          0.96,
+          0.72,
+          0.42
+        ],
+        "delay_ms": [
+          8,
+          24
+        ]
+      },
+      "strong": {
+        "quality": [
+          0.99,
+          0.94,
+          0.82
+        ],
+        "delay_ms": [
+          28,
+          65
+        ]
+      },
+      "penalty": {
+        "math": 0.09,
+        "logic": 0.12,
+        "python": 0.15,
+        "summary": 0.04,
+        "conversation": 0.05
+      },
+      "failure_probability": 0.0
+    },
+    "pricing": {
+      "version": 1,
+      "source": "synthetic USD per million tokens",
+      "cheap": [
+        0.2,
+        0.6
+      ],
+      "strong": [
+        3,
+        9
+      ],
+      "real": {}
+    },
+    "routing": {
+      "length": 160,
+      "tokens": 45,
+      "turns": 2,
+      "min_score": 2
+    },
+    "cache": {
+      "version": 1,
+      "threshold": 0.95,
+      "ttl": 600,
+      "capacity": 500,
+      "max_temperature": 0.2
+    },
+    "evaluation": {
+      "margin": 0.05,
+      "bootstrap": 2000,
+      "thresholds": [
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.92,
+        0.95,
+        0.98
+      ]
+    }
+  },
+  "limitations": "Injected mock faults, transient test limits.",
+  "results": [
+    {
+      "simulated": true,
+      "scenario": "cheap unavailable",
+      "router": "always_cheap",
+      "status": 200,
+      "model": "mock-strong",
+      "fallback": true,
+      "state": "open",
+      "errors": "['unavailable']"
+    },
+    {
+      "simulated": true,
+      "scenario": "open",
+      "router": "always_cheap",
+      "status": 200,
+      "model": "mock-strong",
+      "fallback": true,
+      "state": "open",
+      "errors": "[]"
+    },
+    {
+      "simulated": true,
+      "scenario": "recovery",
+      "router": "always_cheap",
+      "status": 200,
+      "model": "mock-cheap",
+      "fallback": false,
+      "state": "closed",
+      "errors": "[]"
+    },
+    {
+      "simulated": true,
+      "scenario": "strong unavailable",
+      "router": "always_strong",
+      "status": 200,
+      "model": "mock-cheap",
+      "fallback": true,
+      "state": "open",
+      "errors": "['unavailable']"
+    },
+    {
+      "simulated": true,
+      "scenario": "timeout",
+      "router": "always_cheap",
+      "status": 200,
+      "model": "mock-cheap",
+      "fallback": false,
+      "state": "closed",
+      "errors": "['timeout']"
+    },
+    {
+      "simulated": true,
+      "scenario": "temporary limit",
+      "router": "always_cheap",
+      "status": 200,
+      "model": "mock-cheap",
+      "fallback": false,
+      "state": "closed",
+      "errors": "['429']"
+    },
+    {
+      "simulated": true,
+      "scenario": "budget",
+      "router": "always_cheap",
+      "status": 402,
+      "model": null,
+      "fallback": null,
+      "state": "closed",
+      "errors": "None"
+    },
+    {
+      "simulated": true,
+      "scenario": "saturation",
+      "router": "always_cheap",
+      "status": 503,
+      "model": null,
+      "fallback": null,
+      "state": "closed",
+      "errors": "None"
+    },
+    {
+      "simulated": true,
+      "scenario": "busy",
+      "router": "always_cheap",
+      "status": 200,
+      "model": "mock-cheap",
+      "fallback": false,
+      "state": "closed",
+      "errors": "['timeout']"
+    },
+    {
+      "simulated": true,
+      "scenario": "8 duplicates, 1 call",
+      "router": "rule_based",
+      "status": 200,
+      "model": null,
+      "fallback": null,
+      "state": null,
+      "errors": null
+    }
+  ],
+  "n": 10
+}

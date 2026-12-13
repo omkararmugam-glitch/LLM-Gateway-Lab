@@ -1,0 +1,4 @@
+cheap: {quality: [0.96, 0.72, 0.42], delay_ms: [8, 24]}
+strong: {quality: [0.99, 0.94, 0.82], delay_ms: [28, 65]}
+penalty: {math: 0.09, logic: 0.12, python: 0.15, summary: 0.04, conversation: 0.05}
+failure_probability: 0.0
